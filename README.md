@@ -22,6 +22,8 @@ Zelfde werking als AI-denkspoor: stations lezen, Denkspoor Radio (voorlezen met 
 |---|---|
 | `index.html` | De pagina. Werkt los (GitHub Pages) en als Claude-artifact. |
 | `data/theories.json` | Alle 51 stations. |
+| `bronnen.html` | Kijk-, luister- en leeswerk uit de laatste drie afleveringen: nieuw naar oud, per aflevering video, audio, tekst. |
+| `data/bronnen.json` | De bronnen, met wie het aanraadde, tijdstip en waarom. |
 | `data/meta.json` | Laatst verwerkte aflevering en geciteerde afleveringen. |
 | `satoshi-radio-crypto-denkspoor.md` | Alle stations als bron voor NotebookLM. |
 

@@ -1,0 +1,319 @@
+{
+ "bijgewerkt": "2026-12-07",
+ "afleveringen": [
+  {
+   "nr": 444,
+   "titel": "NSA-alarm over encryptie, paniek door Cloudflare-CEO en Bitcoin zakt naar $52.000",
+   "datum": "2026-12-03",
+   "basis": "Shownotes en bookmarks van de aflevering",
+   "items": [
+    {
+     "soort": "tekst",
+     "titel": "NSA-advies: direct over op post-quantum cryptografie",
+     "wie": "Peter",
+     "tijd": "00:45:00",
+     "waarom": "Het startpunt van deel twee van de onrust. Zij leggen uit waarom 'onmiddellijk overstappen' en 'geen acute dreiging' niet tegenstrijdig zijn: de migratie duurt jaren en harvest now, decrypt later is een reëel risico.",
+     "url": "",
+     "zoek": "x:NSA post-quantum cryptography immediately",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Joint statement van Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle",
+     "wie": "Peter",
+     "tijd": "00:45:00",
+     "waarom": "Laat zien hoe breed Big Tech het NSA-advies steunt. Lees het naast het NSA-bericht om te zien hoe kort en algemeen de verklaring zelf is.",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "zoek": "",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Matthew Prince (Cloudflare): \"Do not ignore this\"",
+     "wie": "Peter",
+     "tijd": "00:45:00",
+     "waarom": "Volgens de heren de grootste aanjager van de koersdaling: zij schatten acht van de tien procentpunten. Interessant om te zien hoe één tweet een markt raakt, en hoe hij later terugkrabbelde.",
+     "url": "",
+     "zoek": "x:Matthew Prince assume everything that uses RSA or ECC",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Vitalik Buterin over 'vagueposting' van AI-labs",
+     "wie": "Peter",
+     "tijd": "00:45:00",
+     "waarom": "Volgens hen de beste samenvatting van de week: publiceer resultaten open en wetenschappelijk, en maak van cryptografie geen sociaal spel.",
+     "url": "",
+     "zoek": "x:Vitalik vagueposting proper open-science way",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Nic Carter: 'The Vaguepost Council'",
+     "wie": "Peter",
+     "tijd": "00:45:00",
+     "waarom": "Sluit aan bij hun ergernis van deze week: AI-labs die hinten op doorbraken zonder resultaten te delen. Lees het als kritiek op de communicatie, niet op de techniek.",
+     "url": "",
+     "zoek": "x:Nic Carter Vaguepost Council",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Overzichtsdraad over de encryptiegeruchten",
+     "wie": "Peter",
+     "tijd": "",
+     "waarom": "Handig om de tijdlijn terug te lezen: van de eerste vage posts uit de AI-labs tot het NSA-advies. Daarmee volg je de rest van de aflevering makkelijker.",
+     "url": "",
+     "zoek": "x:encryptie geruchten AI labs draadje",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Sentiment op X: \"I just sold roughly 50% of my bitcoin\" en de satire erop",
+     "wie": "Peter",
+     "tijd": "01:15:00",
+     "waarom": "Een momentopname van de paniek, met de grap dat bitcoiners jaren over OP_RETURN debatteerden in plaats van over het echte probleem. Dat is precies hun punt: kijk naar de olifant in de kamer.",
+     "url": "",
+     "zoek": "x:debating JPEGs CSAM spam OP_RETURN",
+     "bron": "shownotes"
+    }
+   ]
+  },
+  {
+   "nr": 443,
+   "titel": "Satoshi Radio #443",
+   "datum": "2026-11-26",
+   "basis": "Geen shownotes beschikbaar; samengesteld uit het transcript",
+   "items": [
+    {
+     "soort": "video",
+     "titel": "Talk van Bart Mol op Bitcoin Amsterdam",
+     "wie": "Bart",
+     "tijd": "00:49:47",
+     "waarom": "Na de Coldcard-hack de vervolgvraag: hoe organiseer je self-custody een niveau hoger? Zijn talk gaat over precies welke extra lagen (passphrase, meerdere wallets) dat risico verkleinen.",
+     "url": "",
+     "zoek": "yt:Bart Mol Bitcoin Amsterdam",
+     "bron": "transcript"
+    },
+    {
+     "soort": "audio",
+     "titel": "Turing Station, aflevering 18",
+     "wie": "Bert",
+     "tijd": "01:10:29",
+     "waarom": "Bert noemt deze aflevering als uitleg van complexiteitsklassen en hoe algoritmes schalen. Dat heb je nodig om berichten als 'cryptografie gekraakt' te kunnen wegen: een beter schalend algoritme is in de praktijk vaak nog onbruikbaar.",
+     "url": "https://turingstation.nl/podcast/18-werk-je-beter-met-een-ai-agent-of-met-een-heel-team-van-agents",
+     "zoek": "",
+     "bron": "transcript"
+    },
+    {
+     "soort": "audio",
+     "titel": "Crypto Cast met Milou Brandt",
+     "wie": "Bert",
+     "tijd": "00:13:38",
+     "waarom": "Over hoe Nederlanders tegen beleggen aankijken. Milou Brandt schreef er een boek over; volgens Bert interessant om te horen hoe mensen reageren als je over beleggen begint.",
+     "url": "",
+     "zoek": "g:Crypto Cast Milou Brandt Bert Slagter",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "DNB: Overzicht Financiële Stabiliteit, najaar 2026",
+     "wie": "Bert",
+     "tijd": "00:50:09",
+     "waarom": "Bert vindt deze DNB-rapporten altijd goed leesbaar. Deze keer staan AI-gerelateerde risico's bovenaan, terwijl de ruimte om schokken op te vangen kleiner wordt. Dat sluit aan op zijn eigen keynote.",
+     "url": "https://www.dnb.nl/publicaties/publicaties-dnb/ofs/overzicht-financiele-stabiliteit-najaar-2026/",
+     "zoek": "",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Post-mortem van Coinkite over de Coldcard-hack",
+     "wie": "Bart",
+     "tijd": "00:36:39",
+     "waarom": "Interessant omdat er een echt dilemma in zit: vijftien onafhankelijke audits en zelfs AI-reviews vonden de fout niet. Wat had een fabrikant dan nog meer moeten doen? Bart vond het rapport de moeite van het doornemen waard.",
+     "url": "",
+     "zoek": "g:Coinkite Coldcard postmortem report",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Alex Thorn (Galaxy): wie bezit de bitcoin-ETF's?",
+     "wie": "Bert",
+     "tijd": "00:33:12",
+     "waarom": "Nuanceert de record-uitstroom uit de ETF's. Adviseurs en wealth platforms bouwen elk kwartaal verder op; de uitstroom komt vooral van hedgefunds die de basis trade afbouwen.",
+     "url": "",
+     "zoek": "x:Alex Thorn Galaxy 13F bitcoin ETF holders",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Farside: dagelijkse ETF-flows",
+     "wie": "Bart",
+     "tijd": "00:31:59",
+     "waarom": "Een kale tabel zonder advertenties of pop-ups, precies wat je nodig hebt. Volgens Bert ook prima leesbaar voor AI-agents.",
+     "url": "https://farside.co.uk",
+     "zoek": "",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Charles Guillemet (CTO Ledger) over de cryptografiegeruchten",
+     "wie": "Peter",
+     "tijd": "01:06:55",
+     "waarom": "Geeft context bij de geruchten over doorbraken van AI-labs. Hij verwacht zelf niet dat zulke resultaten eraan komen. Bert legt daarna uit waarom je eerst moet kijken of een nieuw algoritme praktisch bruikbaar is.",
+     "url": "",
+     "zoek": "x:Charles Guillemet cryptographic primitives rumors frontier labs",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Jeff Park: \"Bitcoin is the exit\"",
+     "wie": "Bert",
+     "tijd": "01:56:22",
+     "waarom": "In een week vol 'crypto is dood' brengt dit de kern terug: bitcoin als nooduitgang van het financiële systeem. Dat verhaal staat volgens hen nog steeds.",
+     "url": "",
+     "zoek": "x:Jeff Park bitcoin is the exit",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Mippo en Jonah: \"de crypto-industrie van vroeger bestaat niet meer\"",
+     "wie": "Bert",
+     "tijd": "01:48:01",
+     "waarom": "Een goede peiling van het sentiment bij ervaren crypto-mensen. Bart en Bert zijn het niet eens over hoe serieus je dit moet nemen, en juist dat gesprek maakt het de moeite waard.",
+     "url": "",
+     "zoek": "x:Mippo the crypto industry that I grew up in isn't here anymore",
+     "bron": "transcript"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Gehoord.de van Jeroen Wollaars (met MCP)",
+     "wie": "Bert",
+     "tijd": "00:16:50",
+     "waarom": "Transcripten van Kamerdebatten, politieke podcasts en talkshows, en je kunt er via een MCP-server vragen aan stellen. Bert noemt het briljant; handig om bijvoorbeeld de box 3-behandeling na te lezen.",
+     "url": "",
+     "zoek": "g:gehoord Jeroen Wollaars MCP",
+     "bron": "transcript"
+    }
+   ]
+  },
+  {
+   "nr": 442,
+   "titel": "Komt het ooit nog goed met Bitcoin?",
+   "datum": "2026-11-19",
+   "basis": "Shownotes en bookmarks, aangevuld met het transcript",
+   "items": [
+    {
+     "soort": "video",
+     "titel": "Stanley Druckenmiller op de TomorrowX Summit",
+     "wie": "Peter",
+     "tijd": "00:48:28",
+     "waarom": "Een van de bekendste macrobeleggers zegt dat hij zich geen periode herinnert met minder zicht op de komende twaalf maanden. Bert ziet er het dilemma van Taleb in: je wilt beschermd zijn tegen een crash, maar wel meeprofiteren als het meezit.",
+     "url": "",
+     "zoek": "yt:Druckenmiller TomorrowX Summit not playing",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "audio",
+     "titel": "Crypto Cast over de debasement trade, met Paul Buitink",
+     "wie": "Bert",
+     "tijd": "01:22:45",
+     "waarom": "Een uur over de staat van het financiële systeem: deglobalisering, hoge staatsschulden en waarom inflatie hoger en grilliger blijft. De achtergrond van hun macroverhaal.",
+     "url": "",
+     "zoek": "g:Crypto Cast debasement trade Paul Buitink Bert Slagter",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "FD: Kraken wil bank worden",
+     "wie": "Bert",
+     "tijd": "00:25:25",
+     "waarom": "Past in de trend die zij zien: cryptobedrijven worden bank en banken gaan crypto aanbieden. Zij verwachten dat beide werelden rond 2030 grotendeels hetzelfde aanbieden.",
+     "url": "",
+     "zoek": "g:FD Kraken wil bank worden Arjun Sethi",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Payward neemt Tribe Capital over",
+     "wie": "Bert",
+     "tijd": "00:25:25",
+     "waarom": "Het concrete bewijs bij het FD-verhaal: Kraken voegt private markets toe om minder afhankelijk te zijn van handelsinkomsten, die tussen hype en stilte een factor tien kunnen schelen.",
+     "url": "",
+     "zoek": "g:Payward to Acquire Tribe Capital",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Wereldbank onderzoekt stablecoins met Citi en Circle",
+     "wie": "Bert",
+     "tijd": "01:09:46",
+     "waarom": "Volgens Bert een signaal dat instellingen van het abstracte 'crypto kan nuttig zijn' naar 'we gaan het gewoon proberen' bewegen. Het interessante zit in hoe het geld lokaal besteedbaar wordt.",
+     "url": "",
+     "zoek": "g:World Bank Citi Circle stablecoins development projects",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Curatorverslag Knaken: vorderingen €26 miljoen",
+     "wie": "Bart",
+     "tijd": "00:19:50",
+     "waarom": "Laat zien hoe groot het gat is: €26 miljoen aan vorderingen tegenover ongeveer €2,5 miljoen teruggehaald. Een les over tegenpartijrisico bij een Nederlandse partij.",
+     "url": "",
+     "zoek": "g:Knaken curator verslag vorderingen 26 miljoen",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Binance: \"100% 1:1 backing. Funds are SAFU!\"",
+     "wie": "Bart",
+     "tijd": "00:38:54",
+     "waarom": "Na de grote hack zegt Binance alle getroffen tegoeden te hebben gedekt, met een nieuwe proof of reserves. Bart wijst erop dat er nog haken en ogen aan zitten.",
+     "url": "",
+     "zoek": "x:Binance completed coverage proof of reserves snapshot SAFU",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Eric Wall over crypto en AI",
+     "wie": "Bart",
+     "tijd": "00:45:05",
+     "waarom": "Geen doemverhaal, maar een poging de tijdgeest te vangen: de extremen worden extremer, naar boven en naar beneden. Bart raadt aan het zelf door te lezen.",
+     "url": "",
+     "zoek": "x:Eric Wall crypto AI wake up and smell the roses",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Sombere tweets: \"The feeling that bitcoin is over is real\"",
+     "wie": "Peter",
+     "tijd": "00:41:28",
+     "waarom": "Een verzameling die het sentiment vastlegt. Peters les: als mensen geen verklaring vinden, concluderen ze dat het voorbij is. En 50 tot 75% van zulke posts is volgens hem engagement farming.",
+     "url": "",
+     "zoek": "x:the feeling that bitcoin is over is real",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "\"The last bull case for crypto just died\" en ChatGPT Wallet",
+     "wie": "Peter",
+     "tijd": "01:04:01",
+     "waarom": "Peter ontkracht deze post: ChatGPT Wallet gebruikt gewoon je eigen creditcard en lost microbetalingen voor AI-agents niet op. Het scenario waarin AI en crypto elkaar vinden, staat dus nog.",
+     "url": "",
+     "zoek": "x:the last bull case for crypto just died ChatGPT Wallet",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Taleb over de tandarts die naar koersen kijkt (en Kahneman)",
+     "wie": "Bert",
+     "tijd": "01:22:22",
+     "waarom": "Waarom vaak naar de koers kijken meer pijn doet dan plezier, ook bij een goede belegging. Bert schreef er ooit een Alpha-artikel over; Bart wijst op 'Thinking, Fast and Slow'.",
+     "url": "",
+     "zoek": "g:Taleb dentist checking portfolio Fooled by Randomness",
+     "bron": "shownotes"
+    }
+   ]
+  }
+ ]
+}

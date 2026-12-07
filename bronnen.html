@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Crypto Denkspoor · Bronnen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
+<style>
+/* Zusje van de lijnenkaart: per aflevering een perron met bronnen, eerst video, dan audio, dan tekst */
+:root{
+  --bg:#f3f5f7; --surface:#fff; --ink:#14202e; --muted:#5b6878; --rule:#d5dce4;
+  --video:#d6452b; --audio:#1f6fd1; --tekst:#1b9a6c; --signal:#f2b400;
+  --f-body:"Overpass",system-ui,sans-serif; --f-mono:"Overpass Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1720;--surface:#17222e;--ink:#e6edf4;--muted:#93a1b1;--rule:#2a3846;--video:#ff6a4d;--audio:#5b9cff;--tekst:#3cc995;--signal:#ffc933;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1720;--surface:#17222e;--ink:#e6edf4;--muted:#93a1b1;--rule:#2a3846;--video:#ff6a4d;--audio:#5b9cff;--tekst:#3cc995;--signal:#ffc933;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:26px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+header{display:grid;gap:10px}
+.sign{display:inline-flex;align-items:center;gap:10px;justify-self:start;background:var(--ink);color:var(--bg);padding:6px 12px 4px;border-radius:4px;font:600 12px/1 var(--f-mono)}
+.sign i{width:10px;height:10px;border-radius:50%;background:var(--signal)}
+h1{font:800 clamp(30px,5vw,44px)/1.05 var(--f-body);margin:4px 0 0;text-wrap:balance}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pillbtn{display:inline-flex;align-items:center;gap:7px;min-height:40px;border:1.5px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px 4px;font:600 14px/1 var(--f-body);cursor:pointer;text-decoration:none}
+.pillbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pillbtn .dot{width:10px;height:10px;border-radius:50%}
+.note{font-size:13.5px;color:var(--muted);border-left:3px solid var(--signal);padding:4px 10px;max-width:70ch}
+</style>
+<header>
+  <span class="sign"><i></i>Satoshi Radio · bronnen</span>
+  <h1>Kijk-, luister- en leeswerk uit de laatste drie afleveringen</h1>
+  <p class="lede">Wat de heren deze weken bookmarkten of aanraadden, per aflevering van nieuw naar oud. Binnen een aflevering eerst video, dan audio, dan tekst, steeds met kort waarom het de moeite waard is.</p>
+  <div class="nav" role="group" aria-label="Filter op soort">
+    <a class="pillbtn" href="index.html">← Lijnenkaart</a>
+    <span id="chips" style="display:contents"></span>
+  </div>
+  <p class="note">De shownotes bevatten geen links. Waar de bron zelf gevonden is staat 'Open'; anders zoekt de knop de bron op X, YouTube of Google. Bij #443 ontbreken shownotes, die komt uit het transcript.</p>
+</header>
+
+<style>
+.ep{display:grid;gap:12px}
+.ephead{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.ephead h2{font:800 22px/1.15 var(--f-body);margin:0;text-wrap:balance}
+.ephead .nr{font:800 22px/1 var(--f-mono)}
+.ephead small{color:var(--muted);font:400 13px var(--f-mono)}
+.ephead a{font:600 13px var(--f-mono)}
+.group{font:600 12.5px/1 var(--f-mono);color:var(--muted);margin:10px 0 0;display:flex;gap:8px;align-items:center}
+.group .dot{width:9px;height:9px;border-radius:50%}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:6px solid var(--c);border-radius:8px;padding:14px 16px 12px;display:grid;gap:8px}
+.card h3{font:800 17px/1.3 var(--f-body);margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:400 12.5px var(--f-mono);color:var(--muted)}
+.badge{font:600 11.5px/1 var(--f-mono);padding:4px 7px 3px;border-radius:4px;background:var(--c);color:var(--bg)}
+.why{background:var(--bg);border-radius:6px;padding:10px 12px 8px;margin:0;max-width:72ch}
+.why b{display:block;font:600 11.5px/1.2 var(--f-mono);color:var(--muted);margin-bottom:4px}
+.go{justify-self:start;display:inline-flex;align-items:center;gap:6px;min-height:40px;border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px 4px;font:600 13.5px/1 var(--f-body);text-decoration:none}
+.go:hover{background:var(--ink);color:var(--bg)}
+.empty,.state{color:var(--muted);padding:20px 0}
+footer{color:var(--muted);font:400 12.5px var(--f-mono)}
+</style>
+<main id="list"><p class="state">Bronnen laden…</p></main>
+
+<footer>Bron: shownotes en transcripts van Satoshi Radio via de Bitcoin Alpha-connector. Persoonlijk leerproject, geen uitgave van Bitcoin Alpha en geen beleggingsadvies.</footer>
+</div>
+
+<script>
+{
+const SOORT={video:{naam:"Video",kleur:"--video",werk:"kijken"},audio:{naam:"Audio",kleur:"--audio",werk:"luisteren"},tekst:{naam:"Tekst",kleur:"--tekst",werk:"lezen"}};
+const S={data:null,filter:null};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(u||"")?u:"";
+function link(i){
+  const u=safe(i.url);
+  if(u) return {href:u,label:"Open"};
+  const [w,...rest]=String(i.zoek||"").split(":"), q=encodeURIComponent(rest.join(":")||i.titel);
+  if(w==="x") return {href:"https://x.com/search?q="+q,label:"Zoek op X"};
+  if(w==="yt") return {href:"https://www.youtube.com/results?search_query="+q,label:"Zoek op YouTube"};
+  return {href:"https://www.google.com/search?q="+q,label:"Zoek op Google"};
+}
+function chips(){
+  const c=$("chips"); c.innerHTML="";
+  const mk=(k,label,kleur)=>{const b=document.createElement("button");b.type="button";b.className="pillbtn";b.setAttribute("aria-pressed",String(S.filter===k));
+    b.innerHTML=(kleur?`<span class="dot" style="background:var(${kleur})"></span>`:"")+esc(label);
+    b.onclick=()=>{S.filter=S.filter===k?null:k;chips();render()};c.append(b)};
+  mk(null,"Alles");
+  for(const [k,v] of Object.entries(SOORT)) mk(k,v.naam,v.kleur);
+}
+function render(){
+  const l=$("list"); if(!S.data) return;
+  const html=S.data.afleveringen.slice().sort((a,b)=>b.nr-a.nr).map(a=>{
+    const items=a.items.filter(i=>!S.filter||i.soort===S.filter);
+    let body="",last=null;
+    for(const k of Object.keys(SOORT)) for(const i of items.filter(x=>x.soort===k)){
+      const s=SOORT[i.soort];
+      if(last!==k){body+=`<p class="group"><span class="dot" style="background:var(${s.kleur})"></span>${esc(s.naam)}</p>`;last=k}
+      const g=link(i);
+      body+=`<article class="card" style="--c:var(${s.kleur})">
+        <div class="meta"><span class="badge">${esc(s.naam)}</span>${i.wie?`<span>via ${esc(i.wie)}</span>`:""}${i.tijd?`<span>#${a.nr} · ${esc(i.tijd)}</span>`:""}</div>
+        <h3>${esc(i.titel)}</h3>
+        <p class="why"><b>Waarom ${esc(s.werk)}</b>${esc(i.waarom)}</p>
+        <a class="go" href="${esc(g.href)}" target="_blank" rel="noopener">${esc(g.label)} ↗</a>
+      </article>`;
+    }
+    if(!body) body=`<p class="empty">Geen ${esc(SOORT[S.filter].naam.toLowerCase())} in deze aflevering.</p>`;
+    const ep="https://www.youtube.com/results?search_query="+encodeURIComponent("Satoshi Radio #"+a.nr);
+    return `<section class="ep" aria-labelledby="h${a.nr}">
+      <div class="ephead"><span class="nr">#${a.nr}</span><h2 id="h${a.nr}">${esc(a.titel)}</h2>
+      <small>${esc(new Date(a.datum+"T12:00:00").toLocaleDateString("nl-NL",{day:"numeric",month:"long",year:"numeric"}))} · ${esc(a.basis)}</small>
+      <a href="${esc(ep)}" target="_blank" rel="noopener">Aflevering zoeken ↗</a></div>${body}</section>`;
+  }).join("");
+  l.innerHTML=html;
+}
+chips();
+fetch("data/bronnen.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{S.data=d;render()})
+  .catch(()=>{$("list").innerHTML='<p class="state">De bronnen konden niet worden geladen.</p>'});
+}
+</script>
+</body>
+</html>
