@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Crypto Denkspoor</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: zusje van AI-denkspoor. Metrokaart (lijnen = domeinen, stations = crypto-concepten uit Satoshi Radio) boven een perron-paneel */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#14202e; --muted:#5b6878; --rule:#d5dce4;
+  --l-geld:#c98a12; --l-protocol:#1f6fd1; --l-markt:#1b9a6c; --l-custody:#d6452b; --l-regels:#8a4fc9;
+  --signal:#f2b400; --ok:#1b9a6c;
+  --f-display:"Overpass",system-ui,sans-serif; --f-body:"Overpass",system-ui,sans-serif; --f-mono:"Overpass Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1720; --surface:#17222e; --ink:#e6edf4; --muted:#93a1b1; --rule:#2a3846;
+  --l-geld:#f2b84b; --l-protocol:#5b9cff; --l-markt:#3cc995; --l-custody:#ff6a4d; --l-regels:#b98bf0;
+  --signal:#ffc933; --ok:#3cc995; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1720; --surface:#17222e; --ink:#e6edf4; --muted:#93a1b1; --rule:#2a3846;
+  --l-geld:#f2b84b; --l-protocol:#5b9cff; --l-markt:#3cc995; --l-custody:#ff6a4d; --l-regels:#b98bf0;
+  --signal:#ffc933; --ok:#3cc995; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+header{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+.sign{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:6px 12px 4px;border-radius:4px;font:600 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.sign i{width:10px;height:10px;border-radius:50%;background:var(--signal);display:block}
+h1{font:800 clamp(30px,5vw,46px)/1.05 var(--f-display);margin:10px 0 6px;letter-spacing:-.01em;text-wrap:balance}
+.lede{color:var(--muted);max-width:60ch;margin:0}
+.hright{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.refresh{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px 4px;font:600 13px/1 var(--f-body);cursor:pointer}
+.refresh svg{width:14px;height:14px}
+.refresh:hover{border-color:var(--ink)}
+.refresh[aria-busy="true"] svg{animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:600px){.hright{align-items:flex-start}}
+.meter{display:flex;gap:20px;font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.meter b{display:block;font:800 26px/1 var(--f-display);color:var(--ink);font-variant-numeric:tabular-nums}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1.5px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px 4px;font:600 13px/1 var(--f-body);cursor:pointer;display:inline-flex;gap:7px;align-items:center}
+.chip .dot{width:10px;height:10px;border-radius:50%}
+.chip[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.chip:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.stn:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+#q{flex:1 1 200px;min-width:0;max-width:320px;border:1.5px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px 5px;font:inherit}
+.map{background:var(--surface);border:1px solid var(--rule);border-radius:10px;overflow-x:auto}
+.map svg{display:block}
+.map text{fill:var(--ink);font-family:var(--f-body)}
+.map .lbl{font-size:12px;font-weight:600}
+.map .ep{font:400 10.5px var(--f-mono);fill:var(--muted)}
+.map .lname{font:800 13px var(--f-display);letter-spacing:.04em;text-transform:uppercase}
+.stn{cursor:pointer}
+.stn circle.ring{fill:var(--surface);stroke-width:4}
+.stn:hover circle.ring,.stn.sel circle.ring{fill:var(--signal)}
+.stn.dim{opacity:.18}
+.stn .badge{fill:var(--signal)}
+.state{padding:40px 20px;text-align:center;color:var(--muted)}
+.tip{position:fixed;z-index:20;max-width:min(280px,calc(100vw - 32px));background:var(--ink);color:var(--bg);border-radius:8px;padding:10px 12px 8px;font-size:13.5px;line-height:1.45;pointer-events:none;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.tip b{display:block;font:800 13px/1.2 var(--f-display);margin-bottom:3px;color:var(--signal)}
+@media (prefers-reduced-motion:no-preference){.tip{animation:tipIn .12s ease-out}@keyframes tipIn{from{opacity:0;transform:translateY(4px)}}}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.list{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:10px 12px 8px 0;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.row .bar{align-self:stretch;border-radius:8px 0 0 8px}
+.row b{display:block;font-weight:800}
+.row small{color:var(--muted);font-size:12.5px}
+.row[aria-current="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.pill{font:600 11px/1 var(--f-mono);padding:4px 7px 3px;border-radius:4px;border:1px solid var(--rule);color:var(--muted);white-space:nowrap}
+.pill.l1{border-color:var(--signal);color:var(--ink)}
+.pill.l2{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.pill.new{background:var(--signal);border-color:var(--signal);color:#14202e}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:22px clamp(16px,3vw,28px);display:grid;gap:18px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px)}
+@media (max-width:860px){.panel{position:static}}
+.back{display:none;align-items:center;gap:6px;justify-self:start;border:1.5px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px 5px;font:600 13px/1.2 var(--f-body);cursor:pointer}
+.back:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+@media (max-width:860px){.back{display:inline-flex}}
+.panel h2{font:800 28px/1.1 var(--f-display);margin:4px 0 2px;text-wrap:balance}
+.eyebrow{font:600 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.who{color:var(--muted);margin:0}
+.blk h3{font:600 11.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.blk p{margin:0;max-width:65ch}
+.src{font:400 12.5px var(--f-mono);color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.listen a{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);border-radius:999px;padding:5px 11px 3px;font:600 12.5px/1.2 var(--f-mono);color:var(--ink);text-decoration:none}
+.listen a:hover{background:var(--ink);color:var(--bg)}
+.listen a::before{content:"";width:0;height:0;border-left:7px solid currentColor;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.listen a:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.warn{border-left:3px solid var(--signal);padding:6px 10px;font-size:13.5px;color:var(--muted)}
+.levels{display:flex;flex-wrap:wrap;gap:6px}
+.tutor{border-top:1px dashed var(--rule);padding-top:16px;display:grid;gap:10px}
+.tbtns{display:flex;flex-wrap:wrap;gap:6px}
+.btn{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:6px;padding:7px 12px 5px;font:600 13px/1.2 var(--f-body);cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:disabled{opacity:.45;cursor:default}
+textarea,#ask{width:100%;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:9px 11px;font:inherit;resize:vertical}
+.out{background:var(--bg);border-radius:6px;padding:12px 14px;white-space:pre-wrap;min-height:1em;max-width:70ch}
+.out:empty{display:none}
+.note{font-size:12.5px;color:var(--muted)}
+.askrow{display:flex;gap:6px}
+.askrow input{flex:1;min-width:0}
+footer{color:var(--muted);font-size:12.5px;font-family:var(--f-mono)}
+.radio{background:var(--ink);color:var(--bg);border-radius:10px;padding:16px clamp(16px,3vw,24px);display:grid;gap:12px}
+.radio h2{font:800 20px/1.1 var(--f-display);margin:0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.radio h2 .onair{font:600 11px/1 var(--f-mono);letter-spacing:.08em;padding:4px 7px 3px;border-radius:4px;border:1px solid currentColor;opacity:.6}
+.radio h2 .onair.live{background:var(--signal);color:#14202e;border-color:var(--signal);opacity:1}
+.radio .rrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.radio .btn{border-color:var(--bg);color:var(--bg)}
+.radio .btn.primary{background:var(--signal);border-color:var(--signal);color:#14202e}
+.radio label{font:600 12px/1 var(--f-mono);display:inline-flex;gap:6px;align-items:center;opacity:.85}
+.radio select{background:transparent;color:var(--bg);border:1.5px solid var(--bg);border-radius:6px;padding:4px 6px;font:inherit}
+.radio select option{color:#14202e}
+.now{font-size:14px;min-height:2.6em;max-width:75ch}
+.now .spk{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin-right:6px}
+.radio .note{color:var(--bg);opacity:.7}
+@media (prefers-reduced-motion:no-preference){.stn circle.ring{transition:fill .15s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <span class="sign"><i></i>Satoshi Radio · lijnenkaart</span>
+      <h1>Crypto Denkspoor</h1>
+      <p class="lede">Begrippen uit bitcoin en crypto die in Satoshi Radio langskomen, als stations op vijf lijnen. Kies een station voor uitleg, de context uit de aflevering en oefening met Claude. Uitleg, geen beleggingsadvies.</p>
+    </div>
+    <div class="hright">
+      <button class="refresh" id="refresh" type="button" title="Haal de nieuwste versie van de pagina en stations op"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Verversen</button>
+      <div class="meter" aria-live="polite">
+        <div><b id="mTotal">–</b>stations</div>
+        <div><b id="mDone">–</b>begrepen</div>
+        <div><b id="mEp">–</b>t/m aflevering</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls" role="group" aria-label="Filter op lijn">
+    <span id="chips" style="display:contents"></span>
+    <input id="q" type="search" placeholder="Zoek op begrip of bron" aria-label="Zoek">
+  </div>
+
+  <section class="radio" aria-label="Denkspoor Radio">
+    <h2>Denkspoor Radio <span class="onair" id="onair">OFF AIR</span></h2>
+    <div class="rrow">
+      <button class="btn primary" id="rPlayAll" type="button">Speel alle stations</button>
+      <button class="btn" id="rPlayOne" type="button" disabled>Speel gekozen station</button>
+      <button class="btn" id="rPause" type="button" disabled>Pauze</button>
+      <button class="btn" id="rSkip" type="button" disabled>Volgende station</button>
+      <button class="btn" id="rStop" type="button" disabled>Stop</button>
+      <label for="rRate">Tempo <select id="rRate"><option value="0.9">0,9×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option></select></label>
+      <button class="btn" id="rExport" type="button">Bestand voor NotebookLM</button>
+    </div>
+    <div class="now" id="now" aria-live="polite">Presentator en uitlegger lopen per station het begrip, een beeld, de context uit de podcast en een denkvraag door. Het filter hierboven bepaalt welke stations meedoen.</div>
+    <div class="note" id="rNote"></div>
+  </section>
+
+  <div class="map" id="map"><div class="state" id="mapState">Lijnenkaart laden…</div></div>
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <div class="grid">
+    <div class="list" id="list" aria-label="Alle stations"></div>
+    <section class="panel" id="panel" aria-live="polite">
+      <div class="state">Kies een station op de kaart of in de lijst.</div>
+    </section>
+  </div>
+
+  <footer id="foot">Bron: transcripts en shownotes van Satoshi Radio via de Bitcoin Alpha-connector. Tijdstempels verwijzen naar de aflevering. Persoonlijk leerproject, geen uitgave van Bitcoin Alpha en geen beleggingsadvies.</footer>
+</div>
+
+<script>
+const LINES = {
+  geld:{naam:"Geld & macro",kleur:"--l-geld"},
+  protocol:{naam:"Protocol & techniek",kleur:"--l-protocol"},
+  markt:{naam:"Markt & cycli",kleur:"--l-markt"},
+  custody:{naam:"Veiligheid & bewaring",kleur:"--l-custody"},
+  regels:{naam:"Regels & geopolitiek",kleur:"--l-regels"}
+};
+const LEVELS = [["0","Nieuw voor mij"],["1","Snap ik"],["2","Kan ik uitleggen"]];
+const S = {theories:[], meta:null, filter:null, q:"", sel:null, levels:{}, notes:{}, db:null, uid:null, sample:null, chat:[]};
+const $ = id => document.getElementById(id);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function visible(t){
+  if(S.filter && t.lijn!==S.filter) return false;
+  if(!S.q) return true;
+  const q=S.q.toLowerCase();
+  return (t.naam+" "+t.denker+" "+t.kern).toLowerCase().includes(q);
+}
+function firstEp(t){return Math.min(...(t.afleveringen||[]).map(a=>a.nr).filter(Number.isFinite), 999)}
+function byLine(){
+  const out={};
+  for(const k of Object.keys(LINES)) out[k]=[];
+  for(const t of S.theories){(out[t.lijn]||(out[t.lijn]=[])).push(t)}
+  for(const k in out) out[k].sort((a,b)=>firstEp(a)-firstEp(b)||a.naam.localeCompare(b.naam));
+  return out;
+}
+function isNew(t){return S.meta && t.toegevoegd===S.meta.lastEpisode}
+
+function renderChips(){
+  const c=$("chips"); c.innerHTML="";
+  const mk=(key,label,color)=>{
+    const b=document.createElement("button");b.className="chip";b.type="button";
+    b.setAttribute("aria-pressed",String(S.filter===key));
+    b.innerHTML=(color?`<span class="dot" style="background:var(${color})"></span>`:"")+esc(label);
+    b.onclick=()=>{S.filter=(S.filter===key?null:key);renderAll()};
+    c.append(b);
+  };
+  mk(null,"Alle lijnen");
+  for(const [k,l] of Object.entries(LINES)) mk(k,l.naam,l.kleur);
+}
+
+function renderMap(){
+  const lines=byLine(); const keys=Object.keys(lines).filter(k=>lines[k].length);
+  const map=$("map");
+  if(!S.theories.length){return}
+  const GAP=158, X0=88, ROW=128, Y0=56;
+  const maxN=Math.max(...keys.map(k=>lines[k].length));
+  const W=X0+ (maxN-1)*GAP + 140, H=Y0+keys.length*ROW;
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lijnenkaart met ${S.theories.length} begrippen">`;
+  keys.forEach((k,i)=>{
+    const y=Y0+i*ROW, col=css(LINES[k]?.kleur||"--muted")||"#888", n=lines[k].length;
+    const x1=X0, x2=X0+(n-1)*GAP;
+    s+=`<text class="lname" x="${X0-60}" y="${y-30}" style="fill:${col}">${esc(LINES[k]?.naam||k)}</text>`;
+    s+=`<line x1="${x1-14}" y1="${y}" x2="${x2+14}" y2="${y}" stroke="${col}" stroke-width="8" stroke-linecap="round"/>`;
+    lines[k].forEach((t,j)=>{
+      const x=X0+j*GAP, dim=!visible(t), sel=S.sel===t.id;
+      const words=t.naam.split(" "); const l1=[],l2=[];
+      for(const w of words){((l1.join(" ")+" "+w).length<=18&&!l2.length?l1:l2).push(w)}
+      const eps=[...new Set((t.afleveringen||[]).map(a=>"#"+a.nr))].join(" ");
+      s+=`<g class="stn${dim?" dim":""}${sel?" sel":""}" tabindex="0" role="button" data-id="${esc(t.id)}" aria-label="${esc(t.naam)}">
+        <circle class="ring" cx="${x}" cy="${y}" r="10" stroke="${col}"/>
+        ${S.levels[t.id]==="2"?`<circle cx="${x}" cy="${y}" r="4" style="fill:var(--ok)"/>`:S.levels[t.id]==="1"?`<circle cx="${x}" cy="${y}" r="4" style="fill:var(--muted)"/>`:""}
+        ${isNew(t)?`<circle class="badge" cx="${x+10}" cy="${y-10}" r="5"/>`:""}
+        <text class="lbl" x="${x}" y="${y+28}" text-anchor="middle">${esc(l1.join(" "))}</text>
+        ${l2.length?`<text class="lbl" x="${x}" y="${y+43}" text-anchor="middle">${esc(l2.join(" ").slice(0,32))}</text>`:""}
+        <text class="ep" x="${x}" y="${y+(l2.length?58:43)}" text-anchor="middle">${esc(eps)}</text>
+      </g>`;
+    });
+  });
+  s+=`</svg>`;
+  map.innerHTML=s;
+  map.querySelectorAll(".stn").forEach(g=>{
+    g.onpointerdown=e=>{S.lastPointer=e.pointerType};
+    g.onclick=()=>{
+      const id=g.dataset.id;
+      // Aanraken: eerste tik toont de kern, tweede tik op hetzelfde station opent de details.
+      if(S.lastPointer==="touch"&&S.tip!==id){select(id,true);showTip(id);return}
+      if(S.lastPointer==="touch"){hideTip();select(id);return}
+      select(id,true);showTip(id);
+    };
+    g.onkeydown=e=>{S.lastPointer="key";if(e.key==="Enter"||e.key===" "){e.preventDefault();select(g.dataset.id);showTip(g.dataset.id)}};
+    g.onpointerenter=e=>{if(e.pointerType==="mouse")showTip(g.dataset.id)};
+    g.onpointerleave=e=>{if(e.pointerType==="mouse")hideTip()};
+    g.onfocus=()=>{if(g.matches(":focus-visible"))showTip(g.dataset.id)};
+    g.onblur=()=>{if(S.lastPointer!=="touch")hideTip()};
+  });
+  if(S.tip) placeTip();
+}
+
+// ---------- korte kern bij een station ----------
+function shortKern(t){
+  const zinnen=String(t.kern||"").match(/[^.!?]+[.!?]+(\s|$)/g)||[t.kern||""];
+  let s=zinnen[0].trim();
+  if(s.length<70&&zinnen[1]) s+=" "+zinnen[1].trim();
+  return s;
+}
+function placeTip(){
+  const tip=$("tip"), g=$("map").querySelector(`.stn[data-id="${CSS.escape(S.tip)}"]`), t=S.theories.find(x=>x.id===S.tip);
+  if(!g||!t){hideTip();return}
+  tip.innerHTML=`<b>${esc(t.naam)}</b>${esc(shortKern(t))}${S.lastPointer==="touch"?'<span style="display:block;margin-top:4px;opacity:.7;font-size:12px">Tik nog eens voor details</span>':""}`; tip.hidden=false;
+  const r=g.querySelector("circle.ring").getBoundingClientRect(), w=tip.offsetWidth, h=tip.offsetHeight, pad=12;
+  let x=r.left+r.width/2-w/2; x=Math.max(pad,Math.min(x,innerWidth-w-pad));
+  let y=r.top-h-10; if(y<pad) y=r.bottom+10;
+  tip.style.left=x+"px"; tip.style.top=y+"px";
+}
+function showTip(id){S.tip=id;placeTip()}
+function hideTip(){S.tip=null;$("tip").hidden=true}
+document.addEventListener("pointerdown",e=>{if(!e.target.closest?.(".stn"))hideTip()});
+$("map").addEventListener("scroll",hideTip,{passive:true});
+addEventListener("scroll",hideTip,{passive:true});
+addEventListener("resize",hideTip);
+
+function levelPill(id){
+  const l=S.levels[id]||"0";
+  return l==="2"?`<span class="pill l2">uitleggen</span>`:l==="1"?`<span class="pill l1">snap ik</span>`:"";
+}
+function renderList(){
+  const list=$("list"); list.innerHTML="";
+  const lines=byLine();
+  for(const k of Object.keys(lines)) for(const t of lines[k]){
+    if(!visible(t)) continue;
+    const b=document.createElement("button");b.type="button";b.className="row";
+    b.setAttribute("aria-current",String(S.sel===t.id));
+    b.innerHTML=`<span class="bar" style="background:var(${LINES[t.lijn]?.kleur||"--muted"})"></span>
+      <span><b>${esc(t.naam)}</b><small>${esc(t.denker)} · ${[...new Set(t.afleveringen.map(a=>"#"+a.nr))].join(", ")}</small></span>
+      <span>${isNew(t)?`<span class="pill new">nieuw</span> `:""}${levelPill(t.id)}</span>`;
+    b.onclick=()=>select(t.id);
+    list.append(b);
+  }
+  if(!list.children.length) list.innerHTML=`<div class="state">Geen stations gevonden voor dit filter.</div>`;
+}
+
+function renderMeter(){
+  $("mTotal").textContent=S.theories.length||"–";
+  $("mDone").textContent=S.theories.filter(t=>(S.levels[t.id]||"0")!=="0").length;
+  $("mEp").textContent=S.meta?.lastEpisode?("#"+S.meta.lastEpisode):"–";
+  if(S.meta?.updatedAt) $("foot").textContent=`Laatst bijgewerkt ${new Date(S.meta.updatedAt).toLocaleDateString("nl-NL",{day:"numeric",month:"long",year:"numeric"})}, t/m aflevering ${S.meta.lastEpisode}. Bron: transcripts en shownotes van Satoshi Radio via de Bitcoin Alpha-connector. Geen beleggingsadvies.`;
+}
+
+// Link naar de aflevering: zoekt de aflevering op YouTube (Satoshi Radio heeft geen vaste speler-URL met tijdstip).
+function listenLinks(t){
+  const items=(t.afleveringen||[]).map(a=>{
+    const label=`#${a.nr}${a.tijd?" · "+a.tijd:""}`;
+    const href=`https://www.youtube.com/results?search_query=${encodeURIComponent("Satoshi Radio #"+a.nr)}`;
+    return `<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="Zoek aflevering ${a.nr}${a.tijd?", spring zelf naar "+a.tijd:""}">${esc(label)}</a>`;
+  });
+  return `<div class="listen">${items.join("")}</div>`;
+}
+// Terug naar waar je was: de plek op de pagina én het station in beeld op de kaart.
+function goBack(){
+  hideTip(); ctl?.abort?.();
+  const y=S.returnY; S.returnY=null;
+  if(y!=null) scrollTo({top:y,behavior:"smooth"});
+  else $("map").scrollIntoView({behavior:"smooth",block:"start"});
+  const g=$("map").querySelector(`.stn[data-id="${CSS.escape(S.sel||"")}"]`);
+  if(g){const m=$("map"),r=g.getBoundingClientRect(),mr=m.getBoundingClientRect();m.scrollTo({left:m.scrollLeft+r.left-mr.left-mr.width/2,behavior:"smooth"})}
+}
+function select(id,noScroll){
+  if(S.sel!==id){S.chat=[]}
+  S.sel=id; renderMap(); renderList(); renderPanel();
+  if(!noScroll&&matchMedia("(max-width:860px)").matches){S.returnY=scrollY;$("panel").scrollIntoView({behavior:"smooth",block:"start"})}
+}
+
+function renderPanel(){
+  const t=S.theories.find(x=>x.id===S.sel); const p=$("panel");
+  if(!t){p.innerHTML=`<div class="state">Kies een station op de kaart of in de lijst.</div>`;return}
+  const col=LINES[t.lijn]?.kleur||"--muted";
+  const src=listenLinks(t);
+  const lvl=S.levels[t.id]||"0";
+  p.innerHTML=`
+    <button class="back" type="button" data-back>← Terug naar de kaart</button>
+    <div>
+      <div class="eyebrow" style="color:var(${col})">${esc(LINES[t.lijn]?.naam||t.lijn)} ${isNew(t)?'<span class="pill new">nieuw in #'+t.toegevoegd+'</span>':""}</div>
+      <h2>${esc(t.naam)}</h2>
+      <p class="who">${esc(t.denker)}</p>
+    </div>
+    <div class="blk"><h3>Kern</h3><p>${esc(t.kern)}</p></div>
+    <div class="blk"><h3>Beeld</h3><p>${esc(t.beeld)}</p></div>
+    <div class="blk"><h3>In de podcast${t.spreker?" · "+esc(t.spreker):""}</h3><p>${esc(t.toepassing)}</p>${src}</div>
+    ${t.geverifieerd?"":`<div class="warn">Deze context komt uit zoekfragmenten van het transcript en is nog niet nagelezen in de shownotes.</div>`}
+    <div class="blk"><h3>Denkvraag</h3><p>${esc(t.vraag)}</p></div>
+    <div class="blk"><h3>Mijn niveau</h3><div class="levels" id="levels"></div></div>
+    <div class="blk"><h3>Mijn notitie</h3><textarea id="note" rows="2" placeholder="Eigen voorbeeld of gedachte">${esc(S.notes[t.id]||"")}</textarea><div class="note" id="noteState"></div></div>
+    <div class="tutor" id="tutor">
+      <div class="blk"><h3>Oefenen met Claude</h3></div>
+      <div class="tbtns">
+        <button class="btn" data-act="simpel" type="button">Leg simpeler uit</button>
+        <button class="btn" data-act="werk" type="button">Pas toe op de praktijk</button>
+        <button class="btn" data-act="vergelijk" type="button">Vergelijk met ander station</button>
+        <button class="btn" data-act="toets" type="button">Toets mij</button>
+      </div>
+      <div id="quiz" hidden>
+        <textarea id="answer" rows="3" placeholder="Jouw antwoord"></textarea>
+        <div class="tbtns" style="margin-top:6px"><button class="btn primary" id="check" type="button">Controleer mijn antwoord</button></div>
+      </div>
+      <div class="askrow"><input id="ask" type="text" placeholder="Stel een eigen vraag over ${esc(t.naam)}"><button class="btn primary" id="askBtn" type="button">Vraag</button></div>
+      <div class="out" id="out"></div>
+      <div class="tbtns"><button class="btn" id="stop" type="button" hidden>Stop</button></div>
+      <div class="note" id="tnote"></div>
+    </div>`;
+  const lv=$("levels");
+  for(const [v,label] of LEVELS){
+    const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=label;
+    b.setAttribute("aria-pressed",String(lvl===v));
+    b.disabled=!S.uid;
+    b.onclick=()=>{S.levels[t.id]=v;saveProgress();renderAll()};
+    lv.append(b);
+  }
+  if(!S.uid) $("noteState").textContent="Voortgang en notities bewaren kan alleen als je ingelogd bent.";
+  let nt; $("note").oninput=e=>{S.notes[t.id]=e.target.value;clearTimeout(nt);nt=setTimeout(()=>{saveProgress();$("noteState").textContent="Opgeslagen"},900)};
+  $("note").disabled=!S.uid;
+  setupTutor(t);
+  p.insertAdjacentHTML("beforeend",`<button class="back" type="button" data-back>← Terug naar de kaart</button>`);
+  p.querySelectorAll("[data-back]").forEach(b=>b.onclick=goBack);
+}
+
+// ---------- voortgang per kijker ----------
+let saving=false, again=false;
+async function saveProgress(){
+  if(S.local){try{localStorage.setItem("crypto-denkspoor-progress",JSON.stringify({levels:S.levels,notes:S.notes}))}catch{}return}
+  if(!S.db||!S.uid) return;
+  if(saving){again=true;return}
+  saving=true;
+  try{await S.db.doc(`data/users/${S.uid}/progress`).set({levels:S.levels,notes:S.notes,updatedAt:new Date().toISOString()})}
+  catch(e){const n=$("noteState"); if(n) n.textContent="Opslaan lukte niet. Probeer het later opnieuw."}
+  saving=false; if(again){again=false;saveProgress()}
+}
+
+// ---------- tutor ----------
+let ctl=null;
+function ctx(t){
+  return `Theorie: ${t.naam} (${t.denker}).
+Kern: ${t.kern}
+Beeld: ${t.beeld}
+Zo kwam het aan bod in de Nederlandse cryptopodcast Satoshi Radio: ${t.toepassing}`;
+}
+const ME="De lezer is een Nederlandse particulier die bitcoin en crypto echt wil begrijpen, als nieuwsgierige leek en niet als trader.";
+const RULES="Antwoord in het Nederlands, kort en direct (max. 180 woorden), zonder em-dashes en zonder marketingtaal. Als iets onzeker of omstreden is, zeg dat. Geef geen persoonlijk beleggingsadvies en geen koersvoorspellingen.";
+function prompts(t,act,extra){
+  const others=S.theories.filter(x=>x.id!==t.id).map(x=>x.naam).join(", ");
+  switch(act){
+    case "simpel": return `${RULES}\n\n${ctx(t)}\n\nLeg deze theorie uit alsof je het vertelt aan een slimme twaalfjarige. Gebruik één alledaags voorbeeld dat niet in de tekst hierboven staat. Sluit af met één zin: waarom dit ertoe doet voor bitcoin.`;
+    case "werk": return `${RULES}\n\n${ctx(t)}\n\n${ME}\n\nGeef twee concrete situaties uit het dagelijks leven (sparen, betalen, bewaren, nieuws lezen) waar dit begrip zichtbaar wordt, en per situatie één vraag die de lezer zichzelf zou moeten stellen.`;
+    case "vergelijk": return `${RULES}\n\n${ctx(t)}\n\nAndere begrippen op hetzelfde Denkspoor: ${others}.\n\nKies de ene theorie uit die lijst die het meest verhelderend contrasteert of samenwerkt met ${t.naam}. Leg in drie korte alinea's uit: wat ze gemeen hebben, waar ze verschillen, en wat ze samen zeggen over bitcoin.`;
+    case "vraag": return `${RULES}\n\n${ctx(t)}\n\n${ME}\n\nStel één open toetsvraag die test of de lezer de theorie echt begrijpt (toepassen, niet opzeggen). Antwoord met alleen JSON: {"vraag": "..."}`;
+    case "check": return `${RULES}\n\n${ctx(t)}\n\nToetsvraag: ${extra.vraag}\nAntwoord van de lezer: ${extra.antwoord}\n\nBeoordeel eerlijk. Begin met één woord: Goed, Bijna of Nog niet. Zeg daarna wat klopt, wat ontbreekt, en geef een verbeterd modelantwoord van max. 3 zinnen.`;
+  }
+}
+function errText(e){
+  switch(e?.code){
+    case "not_granted": case "sampling_disabled": case "not_declared": case "capability_disabled": case "capability_removed": return "Oefenen met Claude is niet beschikbaar in deze weergave.";
+    case "rate_limited": return "Even te veel vragen achter elkaar. Probeer het over een minuut opnieuw.";
+    case "session_expired": return "Log opnieuw in bij Claude en probeer het nog eens.";
+    case "refused": return "Claude kon deze vraag niet beantwoorden. Formuleer hem anders.";
+    case "cancelled": return "";
+    default: return "Er ging iets mis bij het ophalen van het antwoord. Probeer het opnieuw.";
+  }
+}
+// Zonder ingebouwde Claude (GitHub Pages, of een weergave zonder die mogelijkheid):
+// de knoppen openen een nieuw gesprek op claude.ai met de vraag al ingevuld.
+function openInClaude(text){
+  const a=document.createElement("a");
+  a.href="https://claude.ai/new?q="+encodeURIComponent(text);a.target="_blank";a.rel="noopener";
+  document.body.append(a);a.click();a.remove();
+}
+function setupTutorLink(t){
+  const tutor=$("tutor"), note=$("tnote");
+  $("stop").hidden=true; $("quiz").hidden=true;
+  note.textContent="Opent een gesprek met Claude in een nieuw tabblad, met de vraag al ingevuld.";
+  const quiz=`${RULES}\n\n${ctx(t)}\n\n${ME}\n\nStel me één open toetsvraag die test of ik deze theorie echt begrijp (toepassen, niet opzeggen). Wacht op mijn antwoord. Beoordeel het dan eerlijk: begin met Goed, Bijna of Nog niet, zeg wat klopt en wat ontbreekt, en geef een modelantwoord van max. 3 zinnen.`;
+  tutor.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>{
+    const act=b.dataset.act;
+    openInClaude(act==="toets"?quiz:prompts(t,act));
+  });
+  const ask=()=>{
+    const v=$("ask").value.trim(); if(!v){note.textContent="Typ eerst je vraag.";return}
+    openInClaude(`${RULES}\n\n${ctx(t)}\n\n${ME}\n\nMijn vraag over deze theorie: ${v}`);
+    $("ask").value="";
+  };
+  $("askBtn").onclick=ask; $("ask").onkeydown=e=>{if(e.key==="Enter")ask()};
+}
+function setupTutor(t){
+  const tutor=$("tutor"), out=$("out"), note=$("tnote"), stop=$("stop");
+  if(!S.sample){setupTutorLink(t);return}
+  let quizQ=null;
+  const busy=on=>{tutor.querySelectorAll("button:not(#stop),input").forEach(b=>b.disabled=on);stop.hidden=!on};
+  stop.onclick=()=>ctl?.abort();
+  async function run(input,opts={}){
+    ctl=new AbortController(); busy(true); note.textContent=""; out.textContent="Denkt na…";
+    try{
+      const r=await S.sample(input,{signal:ctl.signal,onText:({text})=>{out.textContent=text},...opts});
+      if(r.truncated) note.textContent="Antwoord afgekapt. Vraag om minder tegelijk.";
+      return r.text;
+    }catch(e){out.textContent=e?.text||"";note.textContent=errText(e);if(e?.code==="not_granted"||e?.code==="sampling_disabled"){S.sample=null;setupTutorLink(t);note.textContent="Claude kan hier niet direct antwoorden. De knoppen openen nu een gesprek met Claude in een nieuw tabblad."}return null}
+    finally{busy(false)}
+  }
+  tutor.querySelectorAll("[data-act]").forEach(b=>b.onclick=async()=>{
+    const act=b.dataset.act;
+    if(act!=="toets"){$("quiz").hidden=true;run(prompts(t,act),{cache:false});return}
+    ctl=new AbortController(); busy(true); note.textContent=""; out.textContent="Vraag wordt bedacht…";
+    try{
+      const j=await S.sample.json(prompts(t,"vraag"),{signal:ctl.signal,cache:false});
+      quizQ=String(j?.vraag||"").trim(); if(!quizQ) throw {code:"invalid_json"};
+      out.textContent="Toetsvraag: "+quizQ; $("quiz").hidden=false; $("answer").value=""; $("answer").focus();
+    }catch(e){out.textContent="";note.textContent=e?.code==="invalid_json"?"Geen bruikbare vraag ontvangen. Probeer het opnieuw.":errText(e)}
+    finally{busy(false)}
+  });
+  $("check").onclick=async()=>{
+    const a=$("answer").value.trim(); if(!a||!quizQ){note.textContent="Typ eerst een antwoord.";return}
+    const q=quizQ; await run(prompts(t,"check",{vraag:q,antwoord:a}),{cache:false});
+    out.textContent="Toetsvraag: "+q+"\n\n"+out.textContent;
+  };
+  const ask=async()=>{
+    const v=$("ask").value.trim(); if(!v) return;
+    $("quiz").hidden=true;
+    if(!S.chat.length) S.chat.push({role:"user",content:`${RULES}\n\n${ctx(t)}\n\n${ME}\n\nBeantwoord de vragen van de lezer over deze theorie.`});
+    S.chat.push({role:"user",content:v}); $("ask").value="";
+    const r=await run([S.chat[0],...S.chat.slice(1).slice(-10)],{cache:false});
+    if(r) S.chat.push({role:"assistant",content:r}); else S.chat.pop();
+  };
+  $("askBtn").onclick=ask; $("ask").onkeydown=e=>{if(e.key==="Enter")ask()};
+}
+
+function renderAll(){renderChips();renderMap();renderList();renderMeter();if(S.sel)renderPanel();$("rPlayOne").disabled=!S.sel}
+
+// ---------- Denkspoor Radio (browser-spraak) ----------
+const R={queue:[],idx:0,line:0,lines:[],playing:false,paused:false,voices:{host:null,expert:null},rate:1,token:0};
+const synth=("speechSynthesis" in window)?window.speechSynthesis:null;
+function pickVoices(){
+  if(!synth) return;
+  const all=synth.getVoices(); const nl=all.filter(v=>/^nl/i.test(v.lang));
+  const pool=nl.length?nl:all;
+  const fem=pool.find(v=>/female|vrouw|claire|ellen|xander/i.test(v.name)&&!/xander/i.test(v.name))||pool[0]||null;
+  const male=pool.find(v=>v!==fem&&/male|man|xander|frank|maarten/i.test(v.name))||pool.find(v=>v!==fem)||fem;
+  R.voices={host:fem,expert:male};
+  $("rNote").textContent=!pool.length?"Er is geen voorleesstem gevonden op dit apparaat.":
+    !nl.length?"Geen Nederlandse stem gevonden; installeer een Nederlandse stem in je systeeminstellingen voor de beste uitspraak.":
+    (R.voices.host===R.voices.expert?"Eén Nederlandse stem beschikbaar; de uitlegger spreekt iets lager.":"");
+}
+if(synth){pickVoices();synth.onvoiceschanged=pickVoices}else{["rPlayAll","rPlayOne","rPause","rSkip","rStop"].forEach(i=>$(i).disabled=true);$("rNote").textContent="Voorlezen wordt in deze weergave niet ondersteund."}
+const lineName=k=>LINES[k]?.naam||k;
+function epText(t){const n=[...new Set((t.afleveringen||[]).map(a=>a.nr))];return n.length>1?"de afleveringen "+n.slice(0,-1).join(", ")+" en "+n.at(-1):"aflevering "+n[0]}
+function script(t,i,n){
+  const L=[];
+  L.push(["host",(i===0?"Welkom bij Denkspoor Radio, de luisterversie van de begrippen uit Satoshi Radio. ":"")+`Station ${i+1} van ${n}: ${t.naam}, op de lijn ${lineName(t.lijn)}. ${t.denker&&!/^eigen|^algemeen/i.test(t.denker)?"Het idee komt van "+t.denker+". ":""}Wat is de kern?`]);
+  L.push(["expert",t.kern]);
+  L.push(["host","Heb je een beeld dat het blijvend maakt?"]);
+  L.push(["expert",t.beeld]);
+  L.push(["host","En hoe kwam het langs in de podcast?"]);
+  L.push(["expert",`In ${epText(t)}${t.spreker?", genoemd door "+t.spreker:""}. ${t.toepassing}${t.geverifieerd?"":" Let op: die context is nog niet nagelezen."}`]);
+  L.push(["host",`Een vraag om over na te denken: ${t.vraag}`]);
+  if(i===n-1) L.push(["host","Dat was het laatste station. Tot de volgende rit."]);
+  return L;
+}
+function chunks(text){return String(text).match(/[^.!?]+[.!?]*\s*/g)?.map(s=>s.trim()).filter(Boolean)||[text]}
+function setOnAir(on){const o=$("onair");o.textContent=on?"ON AIR":"OFF AIR";o.classList.toggle("live",on);["rPause","rSkip","rStop"].forEach(i=>$(i).disabled=!on)}
+function speakLine(){
+  const tok=R.token;
+  if(R.idx>=R.queue.length){stopRadio("Uitzending afgelopen.");return}
+  const t=R.queue[R.idx];
+  if(R.line===0){R.lines=script(t,R.idx,R.queue.length);if(S.sel!==t.id){S.sel=t.id;S.chat=[];renderMap();renderList();renderPanel()}}
+  if(R.line>=R.lines.length){R.idx++;R.line=0;speakLine();return}
+  const [who,text]=R.lines[R.line];
+  $("now").innerHTML=`<span class="spk">${who==="host"?"Presentator":"Uitlegger"}</span>${esc(text)}`;
+  const parts=chunks(text); let p=0;
+  const next=()=>{
+    if(tok!==R.token) return;
+    if(p>=parts.length){R.line++;setTimeout(()=>{if(tok===R.token)speakLine()},who==="host"?350:550);return}
+    const u=new SpeechSynthesisUtterance(parts[p++]);
+    const v=R.voices[who]; if(v){u.voice=v;u.lang=v.lang}else u.lang="nl-NL";
+    u.rate=R.rate; u.pitch=(who==="expert"&&R.voices.host===R.voices.expert)?0.8:1;
+    u.onend=next; u.onerror=e=>{if(e.error!=="interrupted"&&e.error!=="canceled")next()};
+    synth.speak(u);
+  };
+  next();
+}
+function startRadio(list){
+  if(!synth||!list.length) return;
+  synth.cancel(); R.token++; R.queue=list; R.idx=0; R.line=0; R.paused=false; R.playing=true;
+  $("rPause").textContent="Pauze"; setOnAir(true); speakLine();
+}
+function stopRadio(msg){
+  R.token++; R.playing=false; R.paused=false; synth&&synth.cancel(); setOnAir(false);
+  $("rPause").textContent="Pauze"; if(msg) $("now").textContent=msg;
+}
+function orderedVisible(){const l=byLine();return Object.keys(l).flatMap(k=>l[k]).filter(visible)}
+$("rPlayAll").onclick=()=>startRadio(orderedVisible());
+$("rPlayOne").onclick=()=>{const t=S.theories.find(x=>x.id===S.sel);if(t)startRadio([t])};
+$("rStop").onclick=()=>stopRadio("Gestopt.");
+$("rSkip").onclick=()=>{if(!R.playing)return;synth.cancel();R.token++;R.idx++;R.line=0;R.paused=false;$("rPause").textContent="Pauze";speakLine()};
+$("rPause").onclick=()=>{
+  if(!R.playing) return;
+  if(!R.paused){synth.pause();R.paused=true;$("rPause").textContent="Verder"}
+  else{synth.resume();R.paused=false;$("rPause").textContent="Pauze";
+    // sommige browsers hervatten niet: herstart de huidige zin
+    setTimeout(()=>{if(R.playing&&!R.paused&&!synth.speaking){R.token++;speakLine()}},400)}
+};
+$("rRate").onchange=e=>{R.rate=Number(e.target.value)||1};
+addEventListener("pagehide",()=>synth&&synth.cancel());
+
+// ---------- export voor NotebookLM ----------
+function exportMarkdown(){
+  const l=byLine(); const d=new Date().toLocaleDateString("nl-NL",{day:"numeric",month:"long",year:"numeric"});
+  let md=`# Crypto Denkspoor\n\nBegrippen uit bitcoin en crypto die in de Nederlandse podcast Satoshi Radio (Bart Mol, Bert Slagter en Peter Slagter) langskomen. Stand: ${d}, t/m aflevering ${S.meta?.lastEpisode??"?"}.\n\nBron: transcripts en shownotes van Satoshi Radio. Stations met \"nog niet nagelezen\" zijn alleen via zoekfragmenten gevonden. Geen beleggingsadvies.\n\nSuggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, leg verbanden tussen stations, en maak het concreet voor een nieuwsgierige Nederlandse leek.\n`;
+  for(const k of Object.keys(l)){
+    if(!l[k].length) continue;
+    md+=`\n## Lijn: ${lineName(k)}\n`;
+    for(const t of l[k]){
+      const src=t.afleveringen.map(a=>`#${a.nr}${a.tijd?" ("+a.tijd+")":""}`).join(", ");
+      md+=`\n### ${t.naam}\n\n- Denker of bron: ${t.denker}\n- Afleveringen: ${src}${t.spreker?"\n- Genoemd door: "+t.spreker:""}${t.geverifieerd?"":"\n- Status: context nog niet nagelezen"}\n\n**Kern.** ${t.kern}\n\n**Beeld.** ${t.beeld}\n\n**In de podcast.** ${t.toepassing}\n\n**Denkvraag.** ${t.vraag}\n`;
+    }
+  }
+  return md;
+}
+$("rExport").onclick=async()=>{
+  const n=$("rNote");
+  if(!S.theories.length){n.textContent="Nog geen stations geladen.";return}
+  const fname=`crypto-denkspoor-t-m-${S.meta?.lastEpisode??"x"}.md`;
+  if(S.local){
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([exportMarkdown()],{type:"text/markdown"}));a.download=fname;
+    document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+    n.textContent="Gedownload. Upload het bestand als bron in NotebookLM en kies Audio-overzicht.";return;
+  }
+  const dl=await claude.use("downloads");
+  if(!dl){n.textContent="Downloaden is niet beschikbaar in deze weergave.";return}
+  try{await dl.save({filename:`crypto-denkspoor-t-m-${S.meta?.lastEpisode??"x"}.md`,data:exportMarkdown()});n.textContent="Opgeslagen. Upload het bestand als bron in NotebookLM en kies Audio-overzicht."}
+  catch(e){n.textContent=e?.code==="declined"?"":"Opslaan lukte niet. Probeer het opnieuw."}
+};
+
+// ---------- opstarten ----------
+// Verversen: handig als de pagina als app op het beginscherm staat (daar is geen herlaadknop).
+// Voegt een tijdstempel aan de URL toe zodat de browser niet de oude versie uit de cache toont.
+$("refresh").onclick=e=>{
+  e.currentTarget.setAttribute("aria-busy","true");
+  try{const u=new URL(location.href);u.searchParams.set("v",Date.now());location.replace(u.toString())}
+  catch{location.reload()}
+};
+$("q").oninput=e=>{S.q=e.target.value.trim();renderMap();renderList()};
+renderChips();
+// Buiten Claude (bijv. GitHub Pages): data uit de repo, voortgang in deze browser, geen Claude-oefenen.
+async function startLocal(){
+  S.local=true; S.uid="local"; S.sample=null;
+  try{const p=JSON.parse(localStorage.getItem("crypto-denkspoor-progress")||"{}");S.levels=p.levels||{};S.notes=p.notes||{}}catch{}
+  try{
+    const [t,m]=await Promise.all([fetch("data/theories.json",{cache:"no-store"}).then(r=>r.json()),fetch("data/meta.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null)]);
+    S.theories=t.filter(x=>x.naam); S.meta=m; renderAll();
+  }catch{$("mapState").textContent="De stations konden niet worden geladen uit data/theories.json."}
+}
+(async()=>{
+  if(!window.claude||typeof window.claude.use!=="function"){startLocal();return}
+  const [db,user,sample]=await Promise.all([claude.use("db"),claude.use("user"),claude.use("sample")]);
+  S.sample=sample; S.db=db;
+  if(!db){startLocal();return}
+  try{S.uid=user?await user.id():null}catch{S.uid=null}
+  try{
+    const [t,m]=await Promise.all([fetch("data/theories.json",{cache:"no-store"}).then(r=>r.json()),fetch("data/meta.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null)]);
+    S.theories=t.filter(x=>x.naam); S.meta=m; renderAll();
+  }catch{$("mapState").textContent="De stations konden niet worden geladen."}
+  if(S.uid){
+    try{const p=await db.doc(`data/users/${S.uid}/progress`).get();if(p.exists){const d=p.data();S.levels={...(d.levels||{})};S.notes={...(d.notes||{})}}}catch{}
+    renderAll();
+  }
+})();
+</script>
+
+</body>
+</html>

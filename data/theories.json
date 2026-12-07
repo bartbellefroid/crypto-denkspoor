@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "200-weeks",
+  "naam": "200-weeks gemiddelde",
+  "denker": "Technische analyse",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 330,
+    "tijd": "01:31:13"
+   },
+   {
+    "nr": 390,
+    "tijd": "01:38:36"
+   },
+   {
+    "nr": 444,
+    "tijd": "00:07:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Het gemiddelde van de slotkoersen van de afgelopen 200 weken, ongeveer vier jaar. Bitcoin zakte daar historisch zelden langdurig onder, dus het geldt als bodemgebied.",
+  "beeld": "De waterlijn op een kademuur: het water komt er soms bij, maar zelden lang eroverheen.",
+  "toepassing": "In #390 bouwen ze er hun 'handrem'-model mee: samen met het 200-daags gemiddelde bepaalt het wanneer je risico afbouwt. In #444 noemen ze het samen met de realized price als lijn die vaak bodems aanwees.",
+  "vraag": "Wat is jouw eigen 'handrem', en heb je die opgeschreven voordat je hem nodig hebt?",
+  "geverifieerd": true,
+  "toegevoegd": 330
+ },
+ {
+  "id": "21-miljoen",
+  "naam": "De limiet van 21 miljoen",
+  "denker": "Protocolregel van Satoshi Nakamoto",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 341
+   },
+   {
+    "nr": 364
+   },
+   {
+    "nr": 378
+   }
+  ],
+  "spreker": "",
+  "kern": "Er komen nooit meer dan ongeveer 21 miljoen bitcoin. Die grens staat niet in een wet, maar in de software die duizenden nodes draaien. Hij blijft bestaan zolang de gebruikers hem samen afdwingen.",
+  "beeld": "Een grondwet die alleen geldt omdat iedereen zich eraan houdt.",
+  "toepassing": "In #364 benadrukken ze dat de 21 miljoen leunt op die gedeelde afspraak. In #341 doen ze een gedachte-experiment: wat als Michael Saylor 22 miljoen zou willen? En in #378 komt het beeld langs van gebruikers die als een zwerm de limiet verdedigen.",
+  "vraag": "Wat maakt een regel sterker: dat niemand hem kan veranderen, of dat niemand hem wil veranderen?",
+  "geverifieerd": false,
+  "toegevoegd": 341
+ },
+ {
+  "id": "ark",
+  "naam": "Ark",
+  "denker": "Burak Keceli (2023)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 356
+   },
+   {
+    "nr": 368
+   },
+   {
+    "nr": 420
+   },
+   {
+    "nr": 436
+   }
+  ],
+  "spreker": "",
+  "kern": "Een protocol voor goedkope betalingen buiten de blockchain. Een server bundelt transacties van veel gebruikers, die zelf geen kanalen hoeven te beheren zoals bij Lightning. Je houdt wel altijd een eigen uitweg naar de blockchain.",
+  "beeld": "Carpoolen naar de blockchain: samen rijden is goedkoper, maar je mag altijd uitstappen.",
+  "toepassing": "In #356 gaat Ark live op het testnetwerk Signet, in #420 op mainnet: 'een protocol net als Lightning', met meerdere bedrijven die het bouwen. In #436 staat een bookmark over een bug in een Ark-server waarbij een aanvaller 0,75 BTC van de aanbieder zelf meenam.",
+  "vraag": "Welke afweging maak je tussen gemak via een tussenpartij en zelf alles beheren?",
+  "geverifieerd": false,
+  "toegevoegd": 356
+ },
+ {
+  "id": "bessent-put",
+  "naam": "Fed put en Bessent put",
+  "denker": "Marktjargon (sinds de 'Greenspan put')",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 429,
+    "tijd": "00:20:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Het idee dat overheid of centrale bank ingrijpt zodra markten te hard vallen. Beleggers rekenen op dat vangnet en nemen daardoor meer risico.",
+  "beeld": "Een koorddanser die durft te rennen omdat hij weet dat er een net onder hangt.",
+  "toepassing": "In #429 stond de 30-jaarsrente op het hoogste punt sinds 2007 en verdubbelde de Treasury het terugkoopprogramma voor lange staatsobligaties. Dat is geen geldcreatie, want de Treasury is de Fed niet, maar het signaal was duidelijk. Bitcoin steeg die avond ruim 10%.",
+  "vraag": "Welk gedrag lok je uit als iedereen weet dat er altijd iemand ingrijpt?",
+  "geverifieerd": true,
+  "toegevoegd": 429
+ },
+ {
+  "id": "box3",
+  "naam": "Box 3 en vermogensaanwas",
+  "denker": "Nederlands belastingplan",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 401,
+    "tijd": "00:02:35"
+   },
+   {
+    "nr": 403
+   },
+   {
+    "nr": 404
+   },
+   {
+    "nr": 435
+   },
+   {
+    "nr": 436,
+    "tijd": "01:10:00"
+   },
+   {
+    "nr": 441
+   }
+  ],
+  "spreker": "",
+  "kern": "Het plan om werkelijk rendement te belasten, ook als het niet is verzilverd (aanwas). Kritiekpunten in de podcast: beperkte verliesverrekening en een ander regime voor bitcoin in een ETF dan voor spot bitcoin.",
+  "beeld": "Belasting betalen over de stijging van je huis, terwijl je er nog in woont.",
+  "toepassing": "In #401 laten ze met een rekenvoorbeeld zien dat je na een verlies belasting kunt betalen over het herstel. In #436 bespreken ze de NVC-brief 'Dezelfde belegging, dezelfde belasting'. In #441 de vraag of een miljonairsbelasting ook de middenklasse raakt.",
+  "vraag": "Moet de verpakking van een belegging bepalen hoe die belast wordt?",
+  "geverifieerd": true,
+  "toegevoegd": 401
+ },
+ {
+  "id": "cantillon",
+  "naam": "Cantillon-effect",
+  "denker": "Richard Cantillon (18e eeuw)",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 327
+   }
+  ],
+  "spreker": "",
+  "kern": "Nieuw geld komt niet overal tegelijk aan. Wie er het eerst bij is (banken, overheid, vermogenden) koopt nog tegen oude prijzen. Wie het als laatste krijgt, betaalt al de gestegen prijzen.",
+  "beeld": "Wie vooraan in de rij bij het buffet staat, schept nog uit volle schalen.",
+  "toepassing": "Genoemd in #327 in een gesprek over stimuleringsbeleid: het Cantillon-effect maakt rijken rijker, terwijl gerichte steun juist andere groepen bereikt.",
+  "vraag": "Bij welke prijzen in jouw leven merk je dat nieuw geld eerder bij anderen aankwam?",
+  "geverifieerd": false,
+  "toegevoegd": 327
+ },
+ {
+  "id": "capitulatie",
+  "naam": "Capitulatie",
+  "denker": "Marktpsychologie",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 403
+   },
+   {
+    "nr": 419,
+    "tijd": "01:31:52"
+   },
+   {
+    "nr": 421
+   },
+   {
+    "nr": 444,
+    "tijd": "00:07:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "De fase waarin beleggers massaal en gedwongen verkopen: hoge gerealiseerde verliezen, veel handel en een daling die steeds sneller gaat. Vaak, maar niet altijd, dicht bij een bodem.",
+  "beeld": "Een zaal die leegstroomt omdat iedereen tegelijk naar de nooduitgang rent.",
+  "toepassing": "In #421 geven ze de kenmerken. In #419 zakt bitcoin naar $59.000 in een echte capitulatie, met kleinere verliezen dan eerder: logisch, want diep in een bearmarkt staan minder mensen nog op verlies. In #444 beschrijven ze capitulatie als onvrijwillig verkopen omdat je systeem je ertoe dwingt.",
+  "vraag": "Wat dwingt mensen tot verkopen, en hoe voorkom je dat jij die persoon bent?",
+  "geverifieerd": true,
+  "toegevoegd": 403
+ },
+ {
+  "id": "cbdc",
+  "naam": "CBDC en de digitale euro",
+  "denker": "Centrale banken (ECB)",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 368
+   },
+   {
+    "nr": 388
+   },
+   {
+    "nr": 424
+   }
+  ],
+  "spreker": "",
+  "kern": "Digitaal geld dat de centrale bank zelf uitgeeft. Vragen gaan over privacy, programmeerbaarheid en de positie van gewone banken.",
+  "beeld": "Contant geld, maar dan met een digitaal kasboek bij de centrale bank.",
+  "toepassing": "In #424 bespreken ze een waarschijnlijke limiet van zo'n 3.000 tot 5.000 euro per persoon, zodat commerciële banken niet leeglopen. In #368: technisch kan een CBDC privacy bieden, de vraag is of het ontwerp dat doet. In #388 zetten ze een uitspraak van Lagarde in perspectief.",
+  "vraag": "Wat zou jij willen weten over een digitale euro voordat je hem gebruikt?",
+  "geverifieerd": false,
+  "toegevoegd": 368
+ },
+ {
+  "id": "coinjoin",
+  "naam": "CoinJoin en privacy",
+  "denker": "Gregory Maxwell (2013)",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 308
+   },
+   {
+    "nr": 311
+   },
+   {
+    "nr": 322
+   },
+   {
+    "nr": 374
+   }
+  ],
+  "spreker": "",
+  "kern": "Bitcoin is pseudoniem, niet anoniem: elke stap is te volgen. CoinJoin bundelt transacties van meerdere gebruikers, zodat niet te zien is welke input bij welke output hoort.",
+  "beeld": "Twintig mensen gooien gelijke briefjes in een hoed en pakken er elk één uit.",
+  "toepassing": "In #322 leggen ze uit dat geld van een exchange naar wallet naar wallet gewoon te volgen is. In #308 worden de ontwikkelaars van Samourai Wallet opgepakt, in #374 veroordeeld. In #311 moet een Tornado Cash-ontwikkelaar de gevangenis in.",
+  "vraag": "Waar ligt voor jou de grens tussen privacy en verbergen?",
+  "geverifieerd": false,
+  "toegevoegd": 308
+ },
+ {
+  "id": "cycli",
+  "naam": "Daily en weekly cycles",
+  "denker": "Cyclusanalyse (technische analyse)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 318
+   },
+   {
+    "nr": 352
+   },
+   {
+    "nr": 378
+   },
+   {
+    "nr": 408,
+    "tijd": "02:07:30"
+   },
+   {
+    "nr": 439,
+    "tijd": "01:30:00"
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Koersen bewegen in ritmes die in elkaar passen: daily cycles van gemiddeld zo'n 60 dagen binnen weekly cycles van ruim een half jaar. Een cycle low is een verwacht dieptepunt. Een cyclus die lager eindigt dan hij begon, heet 'failed'.",
+  "beeld": "Golven op een getij: je kijkt naar de kleine golf, maar het getij bepaalt de richting.",
+  "toepassing": "In #352 legt Bert de weekly en daily cycle low uit. In #408 staat de koers op dag 48 van een daily cycle en verwacht hij een dip als normaal ritme. In #439 telt hij 31 tot 32 weken tussen de laatste zeven significante bodems.",
+  "vraag": "Helpt een verwacht ritme je om rustig te blijven, of maakt het je juist ongeduldig?",
+  "geverifieerd": true,
+  "toegevoegd": 318
+ },
+ {
+  "id": "dca",
+  "naam": "Periodiek inleggen (DCA)",
+  "denker": "Beleggingsprincipe",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 323
+   },
+   {
+    "nr": 370
+   },
+   {
+    "nr": 401,
+    "tijd": "01:06:20"
+   }
+  ],
+  "spreker": "",
+  "kern": "Dollar cost averaging: op vaste momenten een vast bedrag kopen, wat de koers ook is. Je middelt je instapprijs en haalt het timen en de emotie uit de beslissing.",
+  "beeld": "Elke week dezelfde boodschappen halen, of de aanbiedingen nu goed zijn of niet.",
+  "toepassing": "In #323 deelt Bart een tweet over 'gewoon wekelijks DCA'en' en een reactie van Lyn Alden. In #370 de vraag wat er bij een maandelijkse inleg eigenlijk op het spel staat, en in #401 hoe je je normale ritme aanpast in een bearmarkt.",
+  "vraag": "Welk deel van jouw beslissingen zou je beter kunnen automatiseren om emotie te vermijden?",
+  "geverifieerd": false,
+  "toegevoegd": 323
+ },
+ {
+  "id": "debasement",
+  "naam": "Muntontwaarding (debasement)",
+  "denker": "Historisch verschijnsel, van Romeinse munten tot fiat",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 320
+   },
+   {
+    "nr": 331
+   },
+   {
+    "nr": 392
+   }
+  ],
+  "spreker": "",
+  "kern": "Een overheid die tekorten financiert door geld bij te maken, verwatert de waarde van haar munt. Beleggers vluchten dan naar schaarse bezittingen zoals goud en bitcoin: de 'debasement trade'.",
+  "beeld": "De Romeinse denarius, waarin keizer na keizer steeds minder zilver zat.",
+  "toepassing": "In #331 komt een grafiek langs met de ontwaarding van valuta sinds 2000, zoals de yen. In #392 gaat het over een artikel in The Guardian over de debasement trade, en in #320 klinkt een fragment over landen die hun munt verwateren via tekorten.",
+  "vraag": "Tegen welke munt meet jij je vermogen, en hoe vaak kijk je hoe die munt zelf presteert?",
+  "geverifieerd": false,
+  "toegevoegd": 320
+ },
+ {
+  "id": "difficulty",
+  "naam": "Difficulty adjustment",
+  "denker": "Protocolregel van Satoshi Nakamoto",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 315
+   },
+   {
+    "nr": 402,
+    "tijd": "00:23:02"
+   },
+   {
+    "nr": 428
+   }
+  ],
+  "spreker": "Peter",
+  "kern": "Elke 2016 blokken, ongeveer elke twee weken, past het netwerk de moeilijkheid aan. Zo blijft de bloktijd gemiddeld tien minuten, hoeveel rekenkracht er ook bij komt of verdwijnt.",
+  "beeld": "Een thermostaat die de verwarming bijstelt, hoeveel mensen er ook binnenkomen.",
+  "toepassing": "In #402 legt Peter het mechanisme uit, in een week waarin de koers onder de productiekosten van miners zakte. In #428 is het de reden dat de BIP-110-fork na vier blokken strandde: zonder voldoende rekenkracht en een werkende aanpassing loopt zo'n keten vast.",
+  "vraag": "Waarom maakt dit mechanisme bitcoin minder kwetsbaar voor miners die massaal stoppen?",
+  "geverifieerd": false,
+  "toegevoegd": 315
+ },
+ {
+  "id": "digitaal-goud",
+  "naam": "Digitaal goud of betaalmiddel",
+  "denker": "Discussie zo oud als bitcoin zelf",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 396,
+    "tijd": "00:24:47"
+   },
+   {
+    "nr": 439,
+    "tijd": "00:55:50"
+   }
+  ],
+  "spreker": "",
+  "kern": "Bitcoin kan twee rollen spelen: waardeopslag (digitaal goud) en betaalmiddel. Als waardeopslag heeft het de verwachtingen overtroffen. Als betaalmiddel blijft het achter.",
+  "beeld": "Goud in de kluis tegenover munten in je broekzak.",
+  "toepassing": "In #439 zegt Jack Dorsey dat bitcoin mislukt is als het alleen digitaal goud wordt. De makers delen eigen ervaringen: bij de kapper werkte Lightning niet meer na een nieuwe KYC-eis, en elders moest je bij elke betaling je adres invullen. Technisch staat niets in de weg, het netwerkeffect ontbreekt. In #396 voorspelden ze al dat de betaalrol afvalt en digitaal goud overblijft.",
+  "vraag": "Moet een geldsysteem allebei de rollen kunnen spelen om te slagen?",
+  "geverifieerd": true,
+  "toegevoegd": 396
+ },
+ {
+  "id": "dollar-smile",
+  "naam": "Dollar Smile Theory",
+  "denker": "Stephen Jen (Morgan Stanley)",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 360,
+    "tijd": "01:03:18"
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "De dollar is sterk aan twee uiteinden: bij een wereldwijde crisis (vlucht naar veiligheid) en bij sterke Amerikaanse groei. In het midden, bij matige groei, verzwakt hij.",
+  "beeld": "Een glimlach op een grafiek: hoog links bij paniek, laag in het midden, hoog rechts bij voorspoed.",
+  "toepassing": "Bert bracht de theorie in als bookmark. De les uit #360: de dollar verzwakte toen juist ten opzichte van de euro, ondanks onrust in de wereld. De onzekerheid kwam deels uit het Amerikaanse beleid zelf, en dan werkt de vlucht naar de dollar niet.",
+  "vraag": "Als de veilige haven zelf de bron van onrust wordt, waar zoekt geld dan zijn toevlucht?",
+  "geverifieerd": true,
+  "toegevoegd": 360
+ },
+ {
+  "id": "etf-flows",
+  "naam": "Spot-ETF's en instroom",
+  "denker": "Goedgekeurd in de VS (januari 2024)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 305
+   },
+   {
+    "nr": 337
+   },
+   {
+    "nr": 340
+   },
+   {
+    "nr": 429,
+    "tijd": "01:55:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Beursfondsen die echte bitcoin kopen en bewaren. De dagelijkse in- en uitstroom laat zien hoeveel institutionele en reguliere beleggers erbij komen of vertrekken.",
+  "beeld": "Een nieuwe snelweg-oprit: er kunnen ineens veel meer auto's het netwerk op.",
+  "toepassing": "In #305 komt een analist langs die zegt dat bitcoin zonder ETF's waarschijnlijk op $30.000 had gestaan. In #337 is er de hoogste instroom ooit, bijna $1,4 miljard op een dag. In #429 volgt er na een squeeze echte vraag via de ETF van BlackRock.",
+  "vraag": "Maakt bitcoin via een ETF het doel van bitcoin sterker of zwakker?",
+  "geverifieerd": false,
+  "toegevoegd": 305
+ },
+ {
+  "id": "fear-greed",
+  "naam": "Fear & Greed Index",
+  "denker": "Sentimentmeting (Alternative.me, naar CNN)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 352
+   },
+   {
+    "nr": 403,
+    "tijd": "00:05:07"
+   },
+   {
+    "nr": 408,
+    "tijd": "00:07:58"
+   }
+  ],
+  "spreker": "",
+  "kern": "Een samengestelde index van 0 tot 100 voor angst en hebzucht. Extreme angst viel historisch vaak samen met goede koopmomenten. Een divergentie, waarbij de index stijgt terwijl de koers daalt, kan wijzen op verbeterend sentiment.",
+  "beeld": "Een barometer: hij meet de druk, niet het weer van morgen.",
+  "toepassing": "In #352 stond de index op 10, in #403 op het laagste punt ooit. In #408 leggen ze bullish en bearish divergentie uit.",
+  "vraag": "Hoe meet jij je eigen angst en hebzucht, los van wat de index zegt?",
+  "geverifieerd": true,
+  "toegevoegd": 352
+ },
+ {
+  "id": "fiscale-dominantie",
+  "naam": "Fiscale dominantie",
+  "denker": "Monetaire economie (Sargent en Wallace, 1981)",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 329
+   },
+   {
+    "nr": 358
+   },
+   {
+    "nr": 432
+   }
+  ],
+  "spreker": "",
+  "kern": "Bij fiscale dominantie bepaalt het begrotingsbeleid van de overheid de koers, niet de centrale bank. Als de staat hoge rentes niet kan betalen, kan de centrale bank de rente niet lang hoog houden.",
+  "beeld": "De centrale bank heeft het stuur, maar de overheid staat op het gaspedaal.",
+  "toepassing": "In #329 wordt het begrip uitgelegd: de grootste kracht is niet meer monetair maar fiscaal. In #358 staat het tegenover monetaire dominantie, en in #432 valt het weer bij de Amerikaanse staatsschuld.",
+  "vraag": "Wat betekent het voor spaarders als de rente meer door de staatsschuld wordt bepaald dan door inflatie?",
+  "geverifieerd": false,
+  "toegevoegd": 329
+ },
+ {
+  "id": "funding-liquidaties",
+  "naam": "Funding rate en liquidaties",
+  "denker": "Derivatenmarkt (perpetual futures)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 385
+   },
+   {
+    "nr": 418
+   },
+   {
+    "nr": 401,
+    "tijd": "01:25:02"
+   },
+   {
+    "nr": 429,
+    "tijd": "01:55:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Bij perpetual futures betalen longs en shorts elkaar een funding rate om de prijs dicht bij de spotprijs te houden. Veel hefboom aan één kant is brandstof: als de koers draait, worden posities gedwongen gesloten en versterkt dat de beweging.",
+  "beeld": "Een rij dominostenen die zichzelf omduwt zodra de eerste valt.",
+  "toepassing": "In #385 wordt de funding rate uitgelegd. In #429 gingen recordhoeveelheden shorts in vlammen op, gevolgd door echte vraag: zo'n $550 miljoen instroom in de ETF van BlackRock. In #401 bespreken ze de flash crash van 10 oktober, met naar schatting $28 miljard aan gedwongen afbouw.",
+  "vraag": "Waarom is een stijging met echte kopers sterker dan een stijging door een short squeeze?",
+  "geverifieerd": true,
+  "toegevoegd": 385
+ },
+ {
+  "id": "get-off-zero",
+  "naam": "Get off zero",
+  "denker": "Chris Kuiper (Fidelity)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 408,
+    "tijd": "00:24:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "De bewijslast omgedraaid: niet wie bitcoin heeft moet zich verantwoorden, maar wie nul procent heeft. Met portefeuillewiskunde laat Fidelity zien dat een kleine allocatie veel portefeuilles verbetert zonder veel risico toe te voegen.",
+  "beeld": "Geen paraplu meenemen is ook een voorspelling van het weer.",
+  "toepassing": "In #408 bespreken ze het rapport. Het idee bestaat al jaren, ze schreven er zelf zo'n zeven jaar eerder over, maar nu komt het met echte data van een van de grootste vermogensbeheerders. Directe impact verwachten ze niet: instellingen bewegen langzaam.",
+  "vraag": "Welke 'nul-keuzes' maak je zonder dat je ze als keuze ziet?",
+  "geverifieerd": true,
+  "toegevoegd": 408
+ },
+ {
+  "id": "gradual-print",
+  "naam": "Gradual print",
+  "denker": "Lyn Alden",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 392,
+    "tijd": "01:12:46"
+   }
+  ],
+  "spreker": "Peter",
+  "kern": "Geen explosieve geldcreatie en geen echte krapte, maar geleidelijke, permanente verwatering. Net genoeg liquiditeit om schulden betaalbaar te houden, niet genoeg voor grote nieuwe bubbels.",
+  "beeld": "Geen overstroming, maar een kraan die nooit helemaal dichtgaat.",
+  "toepassing": "Peter bracht de thesis in #392. Ze zien het als mogelijk gunstig voor bitcoin: gestage groei in plaats van een blow-off top gevolgd door een crash.",
+  "vraag": "Hoe merk je langzame verwatering op, als er nooit één dramatisch moment is?",
+  "geverifieerd": true,
+  "toegevoegd": 392
+ },
+ {
+  "id": "gresham",
+  "naam": "Gresham's Law",
+  "denker": "Thomas Gresham (16e eeuw)",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 355
+   },
+   {
+    "nr": 357
+   },
+   {
+    "nr": 358
+   },
+   {
+    "nr": 365
+   }
+  ],
+  "spreker": "",
+  "kern": "Als twee soorten geld naast elkaar als betaalmiddel gelden, geven mensen het slechtste geld uit en houden ze het beste vast. Het goede geld verdwijnt zo uit de circulatie.",
+  "beeld": "Je betaalt bij de bakker met het verfrommelde briefje en houdt het nieuwe in je portemonnee.",
+  "toepassing": "In #357 staat de wet in de titel en wordt de definitie voorgelezen. In #355 dient hij als verklaring waarom mensen eerst hun 'slechte' geld uitgeven. In #358 vergelijken ze hem met een andere economische wet, en in #365 komt de nuance langs dat de wet over een specifieke context gaat.",
+  "vraag": "Welk geld geef jij het liefst als eerste uit, en wat zegt dat over hoe jij de waarde ervan inschat?",
+  "geverifieerd": false,
+  "toegevoegd": 355
+ },
+ {
+  "id": "halving",
+  "naam": "Halving",
+  "denker": "Protocolregel van Satoshi Nakamoto",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 307,
+    "tijd": "00:07:37"
+   },
+   {
+    "nr": 308
+   },
+   {
+    "nr": 315
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Elke 210.000 blokken, ongeveer elke vier jaar, halveert de beloning voor miners. De nieuwe aanwas van bitcoin daalt zo stapsgewijs, tot rond 2140 de laatste bitcoin is uitgegeven.",
+  "beeld": "Een kraan die elke vier jaar half zo ver openstaat.",
+  "toepassing": "In #308 is de halving net achter de rug en bespreken ze het idee dat die het begin van een nieuwe fase zou inluiden. In #315 merken ze op dat er deze keer iets gebeurde zonder dat er een halving aan voorafging. In #307 legt Bert het verband met stock-to-flow.",
+  "vraag": "Als iedereen weet wanneer de halving komt, waarom zou het effect dan niet al in de prijs zitten?",
+  "geverifieerd": false,
+  "toegevoegd": 307
+ },
+ {
+  "id": "harvest-now",
+  "naam": "Harvest now, decrypt later",
+  "denker": "Inlichtingenpraktijk",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 444,
+    "tijd": "00:45:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Aanvallers slaan versleutelde gegevens nu al op, om ze te ontsleutelen zodra dat technisch kan. Daarom moet de overstap naar nieuwe cryptografie ruim vóór die dag gebeuren.",
+  "beeld": "Iemand neemt je kluis mee naar huis en wacht rustig op een betere boor.",
+  "toepassing": "In #444 adviseert de NSA een onmiddellijke overstap naar post-quantum cryptografie en zegt ze tegelijk dat er geen acute dreiging is. Volgens de makers is dat niet tegenstrijdig: zo'n migratie kost jaren, en wat vandaag wordt onderschept kan later alsnog leesbaar zijn.",
+  "vraag": "Welke gegevens van jou zijn over tien jaar nog gevoelig, en hoe zijn ze vandaag versleuteld?",
+  "geverifieerd": true,
+  "toegevoegd": 444
+ },
+ {
+  "id": "helpdeskfraude",
+  "naam": "Helpdeskfraude",
+  "denker": "Social engineering",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 366,
+    "tijd": "00:07:05"
+   },
+   {
+    "nr": 379,
+    "tijd": "00:38:54"
+   },
+   {
+    "nr": 381
+   },
+   {
+    "nr": 436,
+    "tijd": "00:02:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Een oplichter doet zich voor als medewerker van een bank of exchange en laat het slachtoffer zelf geld overmaken. De techniek is niet gehackt, de mens wel.",
+  "beeld": "Een nepconducteur die vriendelijk je kaartje vraagt en je portemonnee meeneemt.",
+  "toepassing": "In #366 merken ze op dat het bij banken helpdeskfraude heet en bij cryptobedrijven ten onrechte cryptofraude. In #436, na de hack op het Deense bevolkingsregister: ga ervan uit dat al je gegevens op straat liggen, en banken moeten van vaste controlevragen naar dynamische verificatie.",
+  "vraag": "Welke controlevraag in jouw leven is eigenlijk vast, en dus te koop na een datalek?",
+  "geverifieerd": true,
+  "toegevoegd": 366
+ },
+ {
+  "id": "hodlers-dilemma",
+  "naam": "The Hodler's Dilemma",
+  "denker": "Jack Mallers (Strike)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 366,
+    "tijd": "01:40:38"
+   },
+   {
+    "nr": 376
+   }
+  ],
+  "spreker": "",
+  "kern": "Hoe gebruik je opgebouwd vermogen in bitcoin voor een huis, reis of bedrijf, zonder te verkopen? Het antwoord van Mallers: lenen met bitcoin als onderpand. Risico's zijn liquidatie bij koersdaling, rente en wat de uitlener met je onderpand doet.",
+  "beeld": "Een hypotheek op je spaarpot in plaats van hem leeg te schudden.",
+  "toepassing": "In #366 zien ze potentie in bitcoin als onderpand, maar zetten ze kanttekeningen bij lenen voor alledaagse uitgaven, door liquidatierisico en rente. In #376 bespreken ze de werking en risico's van bitcoin-backed loans.",
+  "vraag": "Wanneer is lenen tegen een volatiel bezit verstandig, en wanneer een gok?",
+  "geverifieerd": true,
+  "toegevoegd": 366
+ },
+ {
+  "id": "lightning",
+  "naam": "Lightning Network",
+  "denker": "Joseph Poon en Thaddeus Dryja (2016)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 330
+   },
+   {
+    "nr": 356
+   },
+   {
+    "nr": 362
+   },
+   {
+    "nr": 439,
+    "tijd": "00:55:50"
+   }
+  ],
+  "spreker": "",
+  "kern": "Een tweede laag bovenop bitcoin. Je opent een betaalkanaal en betaalt daarbinnen snel en goedkoop. Alleen het openen en sluiten komt op de blockchain.",
+  "beeld": "Een rekening openen in de kroeg en pas aan het eind van de avond afrekenen.",
+  "toepassing": "In #330 wordt BOLT12 opgenomen in de specificaties, een mijlpaal. In #356 heet Lightning 'fantastisch, maar met problemen'. In #439 blijkt uit eigen ervaring dat KYC-eisen en haperende wallets betalen in Nederland lastiger maken.",
+  "vraag": "Wat is belangrijker voor betalen: de techniek, of dat de winkel het accepteert?",
+  "geverifieerd": false,
+  "toegevoegd": 330
+ },
+ {
+  "id": "lindy",
+  "naam": "Lindy-effect",
+  "denker": "Nassim Taleb (naar een idee van Mandelbrot)",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 400,
+    "tijd": "00:14:12"
+   },
+   {
+    "nr": 417
+   },
+   {
+    "nr": 430
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Voor dingen die niet verslijten, zoals ideeën, technologieën en instituties, geldt: hoe langer ze al bestaan, hoe langer ze naar verwachting nog bestaan.",
+  "beeld": "Een boek dat al honderd jaar gelezen wordt, wordt waarschijnlijk over honderd jaar nog gelezen.",
+  "toepassing": "Bert noemt het in #400, toen goud een recordhoogte bereikte. In #417 gaat het om ontwikkelingen die geen hype van de dag zijn, maar waar grote spelers al jaren aan werken. In #430 valt het in een gesprek over de analyses van Jordi Visser.",
+  "vraag": "Hoe oud is bitcoin nu, en hoeveel vertrouwen zou het Lindy-effect daar dan aan geven?",
+  "geverifieerd": false,
+  "toegevoegd": 400
+ },
+ {
+  "id": "mempool",
+  "naam": "Mempool en fee-markt",
+  "denker": "Protocolwerking",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 307
+   },
+   {
+    "nr": 349
+   },
+   {
+    "nr": 357,
+    "tijd": "01:18:16"
+   },
+   {
+    "nr": 361,
+    "tijd": "01:05:02"
+   },
+   {
+    "nr": 366,
+    "tijd": "00:40:43"
+   }
+  ],
+  "spreker": "",
+  "kern": "De mempool is de wachtkamer van onbevestigde transacties. Wie meer fee biedt, komt eerder in een blok. Op lange termijn moeten fees de miners betalen, omdat de blokbeloning steeds verder daalt.",
+  "beeld": "Een veiling om een plek in de bus die elke tien minuten vertrekt.",
+  "toepassing": "In #349 is de mempool opvallend leeg. In #361 vinden ze een lege mempool op lange termijn een risico voor het verdienmodel van miners en daarmee de veiligheid. In #366 heet dat het 'use it or lose it'-dilemma: een waardeopslag die niemand gebruikt, betaalt zijn bewakers niet.",
+  "vraag": "Wie betaalt straks de beveiliging van bitcoin als niemand er transacties mee doet?",
+  "geverifieerd": true,
+  "toegevoegd": 307
+ },
+ {
+  "id": "mev",
+  "naam": "MEV",
+  "denker": "Daian e.a., 'Flash Boys 2.0' (2019)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 305
+   },
+   {
+    "nr": 307
+   }
+  ],
+  "spreker": "",
+  "kern": "Maximal Extractable Value: de extra winst die wie de volgorde van transacties in een blok bepaalt, kan halen. Denk aan voordringen voor een grote order. Het speelt vooral op Ethereum, maar kan ook bij bitcoin mining centraliseren.",
+  "beeld": "Een kassamedewerker die ziet wat jij gaat kopen en het net vóór jou opkoopt.",
+  "toepassing": "In #305 merken ze op dat de 'MEV-oorlogen' van Ethereum zich mogelijk herhalen op bitcoin. In #307 komt het onderscheid langs tussen goede en slechte MEV, waarbij slechte MEV mining pools groter en machtiger maakt.",
+  "vraag": "Wie zou in een eerlijk systeem de volgorde van transacties mogen bepalen?",
+  "geverifieerd": false,
+  "toegevoegd": 305
+ },
+ {
+  "id": "mica",
+  "naam": "MiCA",
+  "denker": "Europese verordening (sinds eind 2024)",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 318
+   },
+   {
+    "nr": 369
+   },
+   {
+    "nr": 370
+   },
+   {
+    "nr": 436,
+    "tijd": "01:10:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "De Europese regels voor cryptodienstverleners en stablecoins. Met één vergunning mag een partij in de hele EU werken, onder toezicht van een nationale toezichthouder.",
+  "beeld": "Een Europees rijbewijs: één keer examen, overal rijden.",
+  "toepassing": "In #369 krijgen Coinbase en Kraken een vergunning, in #370 Bitvavo en Amdax, waarbij de AFM stevig doorvraagt. In #436 noemen ze MiCA en DAC8 als reden dat crypto juist makkelijk te belasten is.",
+  "vraag": "Maakt één Europese regel crypto veiliger, of vooral minder divers?",
+  "geverifieerd": false,
+  "toegevoegd": 318
+ },
+ {
+  "id": "mnav",
+  "naam": "mNAV en treasury companies",
+  "denker": "Michael Saylor / Strategy",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 361,
+    "tijd": "01:38:21"
+   },
+   {
+    "nr": 378,
+    "tijd": "00:51:06"
+   },
+   {
+    "nr": 379,
+    "tijd": "01:15:59"
+   },
+   {
+    "nr": 387
+   },
+   {
+    "nr": 392,
+    "tijd": "01:25:56"
+   },
+   {
+    "nr": 419,
+    "tijd": "00:17:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "mNAV is de beurswaarde van een bitcoin-treasurybedrijf gedeeld door de waarde van zijn bitcoin. Boven 1 betaal je een premie en kan het bedrijf aandelen uitgeven om bitcoin bij te kopen. Onder 1 werkt die machine niet meer. 'BTC yield' is de eigen KPI voor groei in bitcoin per aandeel.",
+  "beeld": "Een beleggingsfonds dat boven of onder zijn intrinsieke waarde noteert.",
+  "toepassing": "In #378 geeft Saylor guidance over bij welke mNAV hij nog aandelen uitgeeft. In #392 is de premie verdampt van boven 3 naar onder 1 en legt Strategy een dollarreserve aan. In #419 vinden ze kritiek op een negatieve BTC yield in één week te smal, omdat tegelijk de reserve werd aangevuld.",
+  "vraag": "Waarom zou je een premie betalen op bitcoin via een aandeel, als je ook de bitcoin zelf kunt kopen?",
+  "geverifieerd": true,
+  "toegevoegd": 361
+ },
+ {
+  "id": "multisig-shamir",
+  "naam": "Multisig en Shamir-back-up",
+  "denker": "Cryptografie (Adi Shamir, 1979)",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 323,
+    "tijd": "00:52:55"
+   },
+   {
+    "nr": 325
+   },
+   {
+    "nr": 427,
+    "tijd": "00:15:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Bij multisig zijn meerdere sleutels nodig om te tekenen, bijvoorbeeld 2 van 3. Bij Shamir Secret Sharing wordt één seed in delen gesplitst, waarvan een minimum nodig is om te herstellen. Multisig verdeelt het tekenen, Shamir verdeelt de back-up.",
+  "beeld": "Een kluis die alleen opengaat met twee van de drie sleutelhouders, tegenover een schatkaart in stukken.",
+  "toepassing": "In #325 kiest Trezor voor Shamir in plaats van multisig. In #427 bleek bij de Coldcard-hack dat wie multisig of een passphrase had, zijn bitcoin hield.",
+  "vraag": "Wat is gevaarlijker voor jou: dat iemand je sleutel steelt, of dat je hem zelf kwijtraakt?",
+  "geverifieerd": true,
+  "toegevoegd": 323
+ },
+ {
+  "id": "mvrv",
+  "naam": "MVRV",
+  "denker": "On-chain analyse (Mahmudov en Puell, 2018)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 305,
+    "tijd": "01:10:30"
+   },
+   {
+    "nr": 337
+   },
+   {
+    "nr": 385
+   },
+   {
+    "nr": 392,
+    "tijd": "01:55:10"
+   }
+  ],
+  "spreker": "",
+  "kern": "Market value gedeeld door realized value: in hoeverre staat de gemiddelde houder op papier in de winst. In bullmarkttoppen loopt hij op naar 3,5 tot 5, bij bodems zakt hij richting 1.",
+  "beeld": "Een thermometer voor ongerealiseerde winst in de hele markt.",
+  "toepassing": "In #337 stond hij op 2,6, met de opmerking dat hij in bullmarkten oploopt tot 3,5 à 5. In #392 zat er evenveel ongerealiseerde winst in de markt als in 2022-2023 bij $30.000: de markt was afgekoeld.",
+  "vraag": "Waarom zou veel papieren winst een markt kwetsbaar maken?",
+  "geverifieerd": true,
+  "toegevoegd": 305
+ },
+ {
+  "id": "new-york-agreement",
+  "naam": "New York Agreement",
+  "denker": "Afspraak van grote bedrijven, 2017",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 324
+   },
+   {
+    "nr": 423
+   },
+   {
+    "nr": 426,
+    "tijd": "00:49:30"
+   }
+  ],
+  "spreker": "",
+  "kern": "In 2017 spraken grote bedrijven en miners in New York af om SegWit in te voeren en daarna de blokgrootte te verdubbelen. De gebruikers wezen dat tweede deel af. Het werd het bewijs dat bedrijven bitcoin niet kunnen sturen.",
+  "beeld": "Een directie die een besluit neemt, terwijl het personeel weigert de nieuwe regels te volgen.",
+  "toepassing": "In #426 lanceren BlackRock, Coinbase, Strategy, Galaxy en anderen het Bitcoin Security Consortium om developers te sponsoren, eerst voor quantumbestendigheid. Voor veel bitcoiners ruikt dat naar 2017: wie betaalt, bepaalt. De makers vinden juist dat bitcoin nog moet veranderen om te winnen, en houden het in de gaten.",
+  "vraag": "Wanneer is geld van grote partijen voor open source een hulp, en wanneer een vorm van sturing?",
+  "geverifieerd": true,
+  "toegevoegd": 324
+ },
+ {
+  "id": "not-your-keys",
+  "naam": "Not your keys, not your coins",
+  "denker": "Bitcoin-gezegde (populair door Andreas Antonopoulos)",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 323,
+    "tijd": "00:56:26"
+   },
+   {
+    "nr": 330
+   },
+   {
+    "nr": 386
+   },
+   {
+    "nr": 427,
+    "tijd": "00:15:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Wie de private keys beheert, heeft feitelijk de bitcoin. Bij een exchange heb je een vordering op die partij, geen bitcoin. Zelf bewaren (self custody) haalt die tussenpartij weg.",
+  "beeld": "Geld in je eigen kluis tegenover een bonnetje van de garderobe.",
+  "toepassing": "In #427, na de Coldcard-hack waarbij meer dan 1.000 BTC verdween bij mensen die alles goed deden, is hun conclusie: self custody is geen makkelijke standaardkeuze. Je wordt je eigen beveiligingsbedrijf. Wie een passphrase of multisig had, was gered. In #323 stelt gast Stef Martens een alternatieve versie van de slogan voor.",
+  "vraag": "Ben jij bereid je eigen beveiligingsbedrijf te zijn, en voor welk bedrag?",
+  "geverifieerd": true,
+  "toegevoegd": 323
+ },
+ {
+  "id": "nothing-stops-this-train",
+  "naam": "Nothing stops this train",
+  "denker": "Lyn Alden",
+  "lijn": "geld",
+  "afleveringen": [
+   {
+    "nr": 366,
+    "tijd": "01:34:30"
+   },
+   {
+    "nr": 429,
+    "tijd": "00:20:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "De Amerikaanse begrotingstekorten blijven groeien, wie er ook regeert. Rente op de schuld vergroot het tekort zelf, en geen politicus wil belastingen verhogen of hard bezuinigen.",
+  "beeld": "Een goederentrein zonder remmen: je kunt de machinist vervangen, niet het spoor.",
+  "toepassing": "In #366 bespreken ze Aldens keynote op de Bitcoin-conferentie in Las Vegas. In #429 zien ze het bevestigd: minister Bessent, ooit criticus van Yellen, voert nu haar programma uit. Voor hen is dit het fundament onder de thesis dat bitcoin niet bij te drukken is.",
+  "vraag": "Als niemand de trein kan stoppen, wat is dan een verstandige plek om te staan?",
+  "geverifieerd": true,
+  "toegevoegd": 366
+ },
+ {
+  "id": "op-return",
+  "naam": "OP_RETURN-discussie",
+  "denker": "Bitcoin Core PR #32359 (2025)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 361,
+    "tijd": "00:21:16"
+   },
+   {
+    "nr": 362
+   },
+   {
+    "nr": 383,
+    "tijd": "00:44:58"
+   },
+   {
+    "nr": 444,
+    "tijd": "01:15:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "OP_RETURN is een plek in een transactie waar je willekeurige data kwijt kunt, met een standaardlimiet. De ruzie: limiet weghalen en de fee-markt laten bepalen, of data filteren als spam.",
+  "beeld": "Een ansichtkaart met een klein vak voor eigen tekst. Mag je er een hele brief op plakken als je genoeg porto betaalt?",
+  "toepassing": "In #361 zetten ze de kampen tegenover elkaar: Peter Todd tegenover Luke Dashjr en Ocean. Zelf neigen ze naar de fee-markt als enige legitieme filter. In #444 zeggen ze dat jaren van OP_RETURN-discussie de aandacht afleidde van het echte probleem: quantum.",
+  "vraag": "Wie hoort te bepalen waarvoor een openbaar netwerk gebruikt mag worden?",
+  "geverifieerd": true,
+  "toegevoegd": 361
+ },
+ {
+  "id": "prediction-markets",
+  "naam": "Prediction markets",
+  "denker": "Polymarket, Kalshi",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 387
+   },
+   {
+    "nr": 395
+   },
+   {
+    "nr": 403
+   },
+   {
+    "nr": 416
+   }
+  ],
+  "spreker": "",
+  "kern": "Markten waarop je handelt in de uitkomst van gebeurtenissen. De prijs is grofweg de kans die de markt inschat. Juridisch de vraag: gokken of derivaat?",
+  "beeld": "Een weddenschap die als thermometer voor de verwachting werkt.",
+  "toepassing": "In #387 bespreken ze Polymarket bij de Nederlandse verkiezingen. In #403 verbiedt de Kansspelautoriteit Polymarket in Nederland, terwijl de Amerikaanse CFTC ze juist als derivaten verdedigt. In #416 de vraag of het in de kern een weddenschap is.",
+  "vraag": "Is een markt die de kans op een gebeurtenis prijst informatie, of een uitnodiging tot manipulatie?",
+  "geverifieerd": false,
+  "toegevoegd": 387
+ },
+ {
+  "id": "proof-of-reserves",
+  "naam": "Proof of reserves en audits",
+  "denker": "Cryptografisch bewijs (Merkle-bomen)",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 366,
+    "tijd": "00:57:16"
+   },
+   {
+    "nr": 428
+   },
+   {
+    "nr": 442
+   },
+   {
+    "nr": 429,
+    "tijd": "01:16:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Een exchange bewijst cryptografisch dat ze de tegoeden van klanten bezit. Zonder bewijs van de schulden zegt dat maar half iets. Een volledige audit van de jaarrekening gaat verder dan een momentopname.",
+  "beeld": "Een bankafschrift laten zien zonder te vertellen hoeveel je nog moet afbetalen.",
+  "toepassing": "In #428 zien bitcoiners het volgens hen als een soort minimumeis, al blijft het lastig. In #442 gaat het over snapshots met zero-knowledge proofs. In #429 rondt Tether een audit door KPMG af, veel meer dan de eerdere momentopnames.",
+  "vraag": "Wat zou jij willen zien voordat je een partij jouw geld toevertrouwt?",
+  "geverifieerd": true,
+  "toegevoegd": 366
+ },
+ {
+  "id": "quantum-ecdsa",
+  "naam": "Quantumrisico en Q-day",
+  "denker": "Shor's algoritme (1994)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 390,
+    "tijd": "01:13:07"
+   },
+   {
+    "nr": 403
+   },
+   {
+    "nr": 409
+   },
+   {
+    "nr": 436,
+    "tijd": "00:37:00"
+   },
+   {
+    "nr": 444,
+    "tijd": "01:15:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "Bitcoin gebruikt SHA-256 voor mining en elliptische-krommecryptografie (ECDSA) voor handtekeningen. Een krachtige quantumcomputer, of nieuwe wiskunde, zou uit een publieke sleutel de private key kunnen afleiden. Q-day is de dag dat dat lukt.",
+  "beeld": "Een slot waarvan de vorm van de sleutel aan de buitenkant te zien is.",
+  "toepassing": "In #444 is hun oordeel: met wat publiek bekend is, is bitcoin niet kapot. Een eventueel risico zit in de handtekeningen, niet in SHA-256, en het echte gevaar is dat de sociale consensus te traag op gang komt. In #436 adviseren ze geen haast: alleen migreren als je publieke sleutel al op de keten staat. In #390 schatte Adam Back het risico nog 20 tot 24 jaar weg.",
+  "vraag": "Hoe neem je als gemeenschap een besluit over munten waarvan de eigenaar misschien al lang weg is?",
+  "geverifieerd": true,
+  "toegevoegd": 390
+ },
+ {
+  "id": "realized-price",
+  "naam": "Realized price",
+  "denker": "On-chain analyse (Coinmetrics, 2018)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 300
+   },
+   {
+    "nr": 325
+   },
+   {
+    "nr": 385
+   },
+   {
+    "nr": 444,
+    "tijd": "00:07:00"
+   }
+  ],
+  "spreker": "",
+  "kern": "De gemiddelde koers waartegen alle bitcoins voor het laatst van eigenaar wisselden. Grofweg de gemiddelde aankoopprijs van de markt. Er bestaat ook een variant voor kortetermijnhouders.",
+  "beeld": "De gemiddelde instapprijs van alle passagiers die nu in de bus zitten.",
+  "toepassing": "In #444 raakt de koers rond $52.000 voor het eerst deze cyclus de realized price. Samen met het 200-weeks gemiddelde is dat volgens hen de lijn die het vaakst bodemgebieden aanwees. In #325 en #385 gaat het over de realized price van beleggers die in de afgelopen vijf maanden kochten.",
+  "vraag": "Wat doet het met de stemming als de gemiddelde houder op verlies komt te staan?",
+  "geverifieerd": true,
+  "toegevoegd": 300
+ },
+ {
+  "id": "selfish-mining",
+  "naam": "Selfish mining en de 51%-aanval",
+  "denker": "Eyal en Sirer (2013)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 318,
+    "tijd": "00:34:17"
+   },
+   {
+    "nr": 376
+   },
+   {
+    "nr": 408,
+    "tijd": "00:42:00"
+   },
+   {
+    "nr": 409
+   }
+  ],
+  "spreker": "",
+  "kern": "Bij een 51%-aanval heeft iemand meer dan de helft van de rekenkracht en kan hij recente blokken herschrijven. Selfish mining kan al met minder: je houdt gevonden blokken achter en publiceert pas als je voorloopt, zodat concurrenten voor niets werken.",
+  "beeld": "Een kaartspeler die zijn slagen achterhoudt en ze pas op tafel legt als hij zeker wint.",
+  "toepassing": "In #408 minde Foundry, met zo'n 35% van de hashrate, zeven blokken op rij, en de tijdstempels pasten niet bij wanneer nodes ze zagen. Mogelijk de eerste selfish mining in het wild. In #376 ging het om Qubic, dat eerst een 51%-aanval op Monero deed.",
+  "vraag": "Hoeveel concentratie van rekenkracht vind jij nog acceptabel voor een 'gedecentraliseerd' netwerk?",
+  "geverifieerd": true,
+  "toegevoegd": 318
+ },
+ {
+  "id": "soft-hard-fork",
+  "naam": "Soft fork en hard fork",
+  "denker": "Protocoltheorie",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 324,
+    "tijd": "01:06:17"
+   },
+   {
+    "nr": 341
+   },
+   {
+    "nr": 423,
+    "tijd": "00:09:42"
+   }
+  ],
+  "spreker": "",
+  "kern": "Een soft fork maakt de regels strenger: oude nodes accepteren nieuwe blokken nog. Een hard fork maakt ze ruimer: oude nodes weigeren nieuwe blokken en de keten kan splitsen.",
+  "beeld": "Een club die de dresscode aanscherpt (oude leden mogen blijven) tegenover een club die een nieuwe ingang bouwt.",
+  "toepassing": "In #324 legt gast Wouter le Roux het verschil uit in een aflevering over de Blocksize War met Aaron van Wirdum. In #423 gaat het over de vraag of BIP-110 een soft of hard fork is; Bart antwoordt: hard fork.",
+  "vraag": "Waarom is het voor een upgrade zo belangrijk dat oude software blijft werken?",
+  "geverifieerd": false,
+  "toegevoegd": 324
+ },
+ {
+  "id": "stablecoins",
+  "naam": "Stablecoins en de GENIUS Act",
+  "denker": "Amerikaanse wet (juli 2025)",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 368
+   },
+   {
+    "nr": 373
+   },
+   {
+    "nr": 397
+   },
+   {
+    "nr": 408,
+    "tijd": "01:11:29"
+   }
+  ],
+  "spreker": "",
+  "kern": "Stablecoins zijn tokens gekoppeld aan de dollar, gedekt door cash en kortlopende staatsobligaties. De GENIUS Act regelt de uitgifte en bepaalt dat ze geen rente aan houders mogen betalen.",
+  "beeld": "Een digitale dollarbon die je overal heen kunt sturen.",
+  "toepassing": "In #397 leggen ze uit dat stablecoins volgens de wet niet rentedragend mogen zijn. In #408 daalt Circle 20% nadat uitlekt dat ook platforms geen rente meer mogen geven, waardoor het groeiscenario deels vervalt.",
+  "vraag": "Waarom zou een overheid willen dat digitale dollars geen rente opleveren?",
+  "geverifieerd": true,
+  "toegevoegd": 368
+ },
+ {
+  "id": "stock-to-flow",
+  "naam": "Stock-to-flow",
+  "denker": "PlanB (2019)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 307,
+    "tijd": "00:07:37"
+   },
+   {
+    "nr": 308
+   },
+   {
+    "nr": 337
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "De verhouding tussen de bestaande voorraad en de jaarlijkse nieuwe productie, als maat voor schaarste. Het model voorspelde koersen op basis van die verhouding, die bij elke halving sprongsgewijs stijgt.",
+  "beeld": "Al het goud dat ooit gedolven is, tegenover wat er per jaar bijkomt.",
+  "toepassing": "In #307 legt Bert het principe uit rond de halving. In #308 merken ze op dat zelfs de bedenker zegt dat het model niet meer klopt, en in #337 staat het in een rijtje modellen dat bleef hangen bij beleggers.",
+  "vraag": "Wat zegt schaarste over prijs, als de vraag niet in het model zit?",
+  "geverifieerd": false,
+  "toegevoegd": 307
+ },
+ {
+  "id": "strategic-reserve",
+  "naam": "Strategic Bitcoin Reserve",
+  "denker": "Executive order VS (maart 2025)",
+  "lijn": "regels",
+  "afleveringen": [
+   {
+    "nr": 322,
+    "tijd": "00:24:18"
+   },
+   {
+    "nr": 342
+   },
+   {
+    "nr": 354
+   },
+   {
+    "nr": 372
+   },
+   {
+    "nr": 423
+   }
+  ],
+  "spreker": "Bart",
+  "kern": "Een land houdt bitcoin aan als reserve, zoals goud. De VS besloten in beslag genomen bitcoin niet meer te verkopen en eventueel budgetneutraal bij te kopen.",
+  "beeld": "Een spaarpot voor slechte tijden, gevuld met wat de politie in beslag nam.",
+  "toepassing": "In #322 beschrijft Bart het idee als een appeltje voor de dorst, net als goud. In #354 wordt de reserve gelanceerd, in #372 blijkt de VS 'maar' 29.988 BTC te hebben, en in #423 hapert de uitvoering.",
+  "vraag": "Wat verandert er voor bitcoin als staten het gaan bezitten?",
+  "geverifieerd": false,
+  "toegevoegd": 322
+ },
+ {
+  "id": "supply-chain",
+  "naam": "Supply chain attack",
+  "denker": "Beveiligingsbegrip",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 314,
+    "tijd": "00:11:16"
+   },
+   {
+    "nr": 323
+   },
+   {
+    "nr": 380
+   },
+   {
+    "nr": 437
+   },
+   {
+    "nr": 443
+   }
+  ],
+  "spreker": "Peter",
+  "kern": "Een aanval die niet op jou zelf mikt, maar op een schakel ervoor: fabriek, leverancier, softwarebibliotheek of verzending. Een variant is Dark Skippy, waarbij vervalste firmware je seed via handtekeningen laat uitlekken.",
+  "beeld": "Gif in de fabriek in plaats van in jouw glas.",
+  "toepassing": "In #314 legt Peter het begrip uit. In #437 bleek een Ledger met een verborgen eSIM de seed van het scherm te lezen, goed voor zo'n $93 miljoen schade. In #380 ging het om een besmet npm-pakket dat webwallets trof, en in #323 om Dark Skippy.",
+  "vraag": "Welke schakels tussen fabriek en jouw hand moet je vertrouwen, en welke kun je controleren?",
+  "geverifieerd": false,
+  "toegevoegd": 314
+ },
+ {
+  "id": "survivorship",
+  "naam": "Survivorship bias",
+  "denker": "Abraham Wald (WOII)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 388
+   },
+   {
+    "nr": 401
+   },
+   {
+    "nr": 431,
+    "tijd": "01:06:38"
+   }
+  ],
+  "spreker": "Peter",
+  "kern": "Je ziet alleen de winnaars die overbleven, niet de velen die afvielen. Daardoor overschat je de kans op succes en lijkt geluk op vakmanschap.",
+  "beeld": "Wald keek naar teruggekeerde bommenwerpers en adviseerde de plekken zónder kogelgaten te versterken: daar werden de vliegtuigen geraakt die niet terugkwamen.",
+  "toepassing": "In #388 noemt een van de makers een eigen Alpha-artikel erover. In #401 valt het beeld van Russische roulette: wie na drie keer overhalen zichzelf geniaal noemt. In #431 bevestigt Peter het in een gesprek over succesverhalen.",
+  "vraag": "Welk succesverhaal in jouw omgeving vertel je zonder de mensen die het niet haalden?",
+  "geverifieerd": false,
+  "toegevoegd": 388
+ },
+ {
+  "id": "tegenpartijrisico",
+  "naam": "Tegenpartijrisico",
+  "denker": "Financieel risicobeheer",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 305
+   },
+   {
+    "nr": 319,
+    "tijd": "01:14:31"
+   },
+   {
+    "nr": 427
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Het risico dat de partij die jouw geld of bezit beheert niet kan of wil leveren: door faillissement, fraude of beslag. Bitcoin in eigen beheer heeft geen tegenpartij, maar legt het risico bij jezelf.",
+  "beeld": "Je fiets in een bewaakte stalling: veilig, tot de stalling failliet gaat.",
+  "toepassing": "In #305 noemen ze geen tegenpartijrisico als een van vier eigenschappen die aandelen, obligaties en bankgeld niet hebben. In #319 legt Bert uit hoe snel dat risico kan uitkomen. In #427: je haalt het weg en neemt in ruil een zware verantwoordelijkheid op je.",
+  "vraag": "Bij wie ligt in jouw financiële leven het tegenpartijrisico, en weet je dat?",
+  "geverifieerd": false,
+  "toegevoegd": 305
+ },
+ {
+  "id": "vierjaarscyclus",
+  "naam": "Vierjaarscyclus",
+  "denker": "Afgeleid van de halving",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 325
+   },
+   {
+    "nr": 389
+   },
+   {
+    "nr": 397
+   },
+   {
+    "nr": 436,
+    "tijd": "01:42:30"
+   },
+   {
+    "nr": 442
+   }
+  ],
+  "spreker": "",
+  "kern": "Het idee dat bitcoin een vast ritme heeft: een piek ongeveer anderhalf jaar na de halving, dan een diepe bearmarkt, dan opnieuw. Strenge varianten noemen zelfs exacte dagen.",
+  "beeld": "De seizoenen: je weet dat de winter komt, maar niet op welke dag de eerste vorst valt.",
+  "toepassing": "In #436 verklaren ze de 'metronomisch precieze' variant dood: de voorspelde bodemdatum ging voorbij zonder bodem. Wat overblijft is wat elke markt heeft: een cyclus van ongeveer vier jaar, zoals de S&P 500 sinds 1945 met gemiddeld 49 maanden. In #325 gebruikt Bert de cyclus om te bepalen wanneer hij meer of minder bitcoin aanhoudt.",
+  "vraag": "Wat gebeurt er met een patroon als iedereen erop gaat handelen?",
+  "geverifieerd": true,
+  "toegevoegd": 325
+ }
+]
