@@ -1,6 +1,6 @@
 # Crypto Denkspoor
 
-Begrippen uit bitcoin en crypto die in de Nederlandse podcast Satoshi Radio (Bart Mol, Bert Slagter en Peter Slagter) langskomen. Stand: 6 december 2026, t/m aflevering 444.
+Begrippen uit bitcoin en crypto die in de Nederlandse podcast Satoshi Radio (Bart Mol, Bert Slagter en Peter Slagter) langskomen. Stand: 11 december 2026, t/m aflevering 445.
 
 Bron: transcripts en shownotes van Satoshi Radio. Stations met "nog niet nagelezen" zijn alleen via zoekfragmenten gevonden. Geen beleggingsadvies.
 
@@ -121,7 +121,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Lindy-effect
 
 - Denker of bron: Nassim Taleb (naar een idee van Mandelbrot)
-- Afleveringen: #400 (00:14:12), #417, #430
+- Afleveringen: #400 (00:14:12), #417, #430, #445 (00:54:39)
 - Genoemd door: Bert
 - Status: context nog niet nagelezen
 
@@ -129,7 +129,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 
 **Beeld.** Een boek dat al honderd jaar gelezen wordt, wordt waarschijnlijk over honderd jaar nog gelezen.
 
-**In de podcast.** Bert noemt het in #400, toen goud een recordhoogte bereikte. In #417 gaat het om ontwikkelingen die geen hype van de dag zijn, maar waar grote spelers al jaren aan werken. In #430 valt het in een gesprek over de analyses van Jordi Visser.
+**In de podcast.** Bert noemt het in #400, toen goud een recordhoogte bereikte. In #417 gaat het om ontwikkelingen die geen hype van de dag zijn, maar waar grote spelers al jaren aan werken. In #430 valt het in een gesprek over de analyses van Jordi Visser. In #445 gebruikt Bart het voor elliptische-krommecryptografie: lang bestaan zonder gekraakt te worden is ook iets waard, tegenover SHRINCS dat pas tien maanden bij Blockstream draait.
 
 **Denkvraag.** Hoe oud is bitcoin nu, en hoeveel vertrouwen zou het Lindy-effect daar dan aan geven?
 
@@ -180,13 +180,13 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Mempool en fee-markt
 
 - Denker of bron: Protocolwerking
-- Afleveringen: #307, #349, #357 (01:18:16), #361 (01:05:02), #366 (00:40:43)
+- Afleveringen: #307, #349, #357 (01:18:16), #361 (01:05:02), #366 (00:40:43), #445 (01:15:33)
 
 **Kern.** De mempool is de wachtkamer van onbevestigde transacties. Wie meer fee biedt, komt eerder in een blok. Op lange termijn moeten fees de miners betalen, omdat de blokbeloning steeds verder daalt.
 
 **Beeld.** Een veiling om een plek in de bus die elke tien minuten vertrekt.
 
-**In de podcast.** In #349 is de mempool opvallend leeg. In #361 vinden ze een lege mempool op lange termijn een risico voor het verdienmodel van miners en daarmee de veiligheid. In #366 heet dat het 'use it or lose it'-dilemma: een waardeopslag die niemand gebruikt, betaalt zijn bewakers niet.
+**In de podcast.** In #349 is de mempool opvallend leeg. In #361 vinden ze een lege mempool op lange termijn een risico voor het verdienmodel van miners en daarmee de veiligheid. In #366 heet dat het 'use it or lose it'-dilemma: een waardeopslag die niemand gebruikt, betaalt zijn bewakers niet. In #445 lopen de fees op naar minimaal zo'n 7 sat/vbyte, en vrezen ze bij een migratie de bioscoop met één uitgang: 4 megabyte per tien minuten.
 
 **Denkvraag.** Wie betaalt straks de beveiliging van bitcoin als niemand er transacties mee doet?
 
@@ -221,13 +221,13 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### New York Agreement
 
 - Denker of bron: Afspraak van grote bedrijven, 2017
-- Afleveringen: #324, #423, #426 (00:49:30)
+- Afleveringen: #324, #423, #426 (00:49:30), #445 (00:20:12)
 
 **Kern.** In 2017 spraken grote bedrijven en miners in New York af om SegWit in te voeren en daarna de blokgrootte te verdubbelen. De gebruikers wezen dat tweede deel af. Het werd het bewijs dat bedrijven bitcoin niet kunnen sturen.
 
 **Beeld.** Een directie die een besluit neemt, terwijl het personeel weigert de nieuwe regels te volgen.
 
-**In de podcast.** In #426 lanceren BlackRock, Coinbase, Strategy, Galaxy en anderen het Bitcoin Security Consortium om developers te sponsoren, eerst voor quantumbestendigheid. Voor veel bitcoiners ruikt dat naar 2017: wie betaalt, bepaalt. De makers vinden juist dat bitcoin nog moet veranderen om te winnen, en houden het in de gaten.
+**In de podcast.** In #426 lanceren BlackRock, Coinbase, Strategy, Galaxy en anderen het Bitcoin Security Consortium om developers te sponsoren, eerst voor quantumbestendigheid. Voor veel bitcoiners ruikt dat naar 2017: wie betaalt, bepaalt. De makers vinden juist dat bitcoin nog moet veranderen om te winnen, en houden het in de gaten. In #445 laat het consortium zich weer horen: volgens Bitcoin Magazine steunt het het voorstel van negen developers voor een post-quantum adrestype.
 
 **Denkvraag.** Wanneer is geld van grote partijen voor open source een hulp, en wanneer een vorm van sturing?
 
@@ -248,14 +248,14 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Lightning Network
 
 - Denker of bron: Joseph Poon en Thaddeus Dryja (2016)
-- Afleveringen: #330, #356, #362, #439 (00:55:50)
+- Afleveringen: #330, #356, #362, #439 (00:55:50), #445
 - Status: context nog niet nagelezen
 
 **Kern.** Een tweede laag bovenop bitcoin. Je opent een betaalkanaal en betaalt daarbinnen snel en goedkoop. Alleen het openen en sluiten komt op de blockchain.
 
 **Beeld.** Een rekening openen in de kroeg en pas aan het eind van de avond afrekenen.
 
-**In de podcast.** In #330 wordt BOLT12 opgenomen in de specificaties, een mijlpaal. In #356 heet Lightning 'fantastisch, maar met problemen'. In #439 blijkt uit eigen ervaring dat KYC-eisen en haperende wallets betalen in Nederland lastiger maken.
+**In de podcast.** In #330 wordt BOLT12 opgenomen in de specificaties, een mijlpaal. In #356 heet Lightning 'fantastisch, maar met problemen'. In #439 blijkt uit eigen ervaring dat KYC-eisen en haperende wallets betalen in Nederland lastiger maken. In #445 staat een bookmark van Bart: John Carvalho over 'Sunsetting Self-Custodial Lightning'.
 
 **Denkvraag.** Wat is belangrijker voor betalen: de techniek, of dat de winkel het accepteert?
 
@@ -303,13 +303,13 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Quantumrisico en Q-day
 
 - Denker of bron: Shor's algoritme (1994)
-- Afleveringen: #390 (01:13:07), #403, #409, #436 (00:37:00), #444 (01:15:00)
+- Afleveringen: #390 (01:13:07), #403, #409, #436 (00:37:00), #444 (01:15:00), #445 (00:40:40)
 
 **Kern.** Bitcoin gebruikt SHA-256 voor mining en elliptische-krommecryptografie (ECDSA) voor handtekeningen. Een krachtige quantumcomputer, of nieuwe wiskunde, zou uit een publieke sleutel de private key kunnen afleiden. Q-day is de dag dat dat lukt.
 
 **Beeld.** Een slot waarvan de vorm van de sleutel aan de buitenkant te zien is.
 
-**In de podcast.** In #444 is hun oordeel: met wat publiek bekend is, is bitcoin niet kapot. Een eventueel risico zit in de handtekeningen, niet in SHA-256, en het echte gevaar is dat de sociale consensus te traag op gang komt. In #436 adviseren ze geen haast: alleen migreren als je publieke sleutel al op de keten staat. In #390 schatte Adam Back het risico nog 20 tot 24 jaar weg.
+**In de podcast.** In #444 is hun oordeel: met wat publiek bekend is, is bitcoin niet kapot. Een eventueel risico zit in de handtekeningen, niet in SHA-256, en het echte gevaar is dat de sociale consensus te traag op gang komt. In #436 adviseren ze geen haast: alleen migreren als je publieke sleutel al op de keten staat. In #390 schatte Adam Back het risico nog 20 tot 24 jaar weg. In #445 ligt er een concreet migratievoorstel: een nieuw adrestype met een post-quantum pad en een kill switch.
 
 **Denkvraag.** Hoe neem je als gemeenschap een besluit over munten waarvan de eigenaar misschien al lang weg is?
 
@@ -325,6 +325,34 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 **In de podcast.** In #444 adviseert de NSA een onmiddellijke overstap naar post-quantum cryptografie en zegt ze tegelijk dat er geen acute dreiging is. Volgens de makers is dat niet tegenstrijdig: zo'n migratie kost jaren, en wat vandaag wordt onderschept kan later alsnog leesbaar zijn.
 
 **Denkvraag.** Welke gegevens van jou zijn over tien jaar nog gevoelig, en hoe zijn ze vandaag versleuteld?
+
+### De munten van Satoshi: bevriezen of laten liggen
+
+- Denker of bron: Debat in de bitcoingemeenschap
+- Afleveringen: #445 (01:22:07)
+- Genoemd door: Bart
+
+**Kern.** Wie niet kan migreren, zoals Satoshi, blijft achter op kwetsbare adressen. Het ene kamp zegt: eigendom is heilig, wie aan andermans munten komt, bouwt het bankensysteem na. Het andere kamp vreest dat gestolen munten bitcoin als institutionele belegging onderuit halen.
+
+**Beeld.** Een onbeheerde erfenis in een kluis waarvan het slot elk jaar zwakker wordt.
+
+**In de podcast.** In #445 zegt Bart dat hij beide kanten kan verdedigen. Bert noemt tussenvormen: een migratieperiode van een aantal jaar waarna niet verplaatste munten bevriezen, of hooguit zo'n 50 BTC per blok uit oude adrestypes. Bart nuanceert het beeld van één piratenschatkist: de munten staan in brokken van 50 op veel adressen, en het wereldwijde KYC/AML-apparaat maakt verzilveren lastig.
+
+**Denkvraag.** Waar ligt voor jou de grens tussen het netwerk beschermen en aan andermans eigendom zitten?
+
+### P2MR en de kill switch
+
+- Denker of bron: Voorstel van negen Bitcoin-developers (december 2026)
+- Afleveringen: #445 (00:49:44)
+- Genoemd door: Bert
+
+**Kern.** Een voorgesteld nieuw adrestype, Pay-to-Merkle-Root. Achter het adres zit een boom met twee paden: een met elliptische-krommecryptografie en een post-quantum pad met SHRINCS, een handtekening op basis van hashes. Blijkt de krommecryptografie ooit gebroken, dan zet een kill switch dat pad voor alle adressen uit en blijft alleen het veilige pad over.
+
+**Beeld.** Een huis met een gewone voordeur en een zware nooddeur: je gebruikt de voordeur, tot de dag dat die wordt dichtgemetseld.
+
+**In de podcast.** In #445 legt Bert het voorstel uit zoals het op 7 en 8 december op tafel lag. SHRINCS-handtekeningen zijn 10 tot 100 keer zo groot, dus het voorstel stelt dat gebruik uit tot het echt nodig is. Om iedereen mee te krijgen mag je sloten stapelen: SHRINCS, de langere kromme P521 en desgewenst Satoshi's secp256k1. Eind januari moet er een concrete BIP liggen.
+
+**Denkvraag.** Wat mag een noodplan kosten dat je pas gebruikt als het misgaat, en wie betaalt als het nooit nodig blijkt?
 
 ## Lijn: Markt & cycli
 
@@ -414,13 +442,13 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Vierjaarscyclus
 
 - Denker of bron: Afgeleid van de halving
-- Afleveringen: #325, #389, #397, #436 (01:42:30), #442
+- Afleveringen: #325, #389, #397, #436 (01:42:30), #442, #445 (01:47:29)
 
 **Kern.** Het idee dat bitcoin een vast ritme heeft: een piek ongeveer anderhalf jaar na de halving, dan een diepe bearmarkt, dan opnieuw. Strenge varianten noemen zelfs exacte dagen.
 
 **Beeld.** De seizoenen: je weet dat de winter komt, maar niet op welke dag de eerste vorst valt.
 
-**In de podcast.** In #436 verklaren ze de 'metronomisch precieze' variant dood: de voorspelde bodemdatum ging voorbij zonder bodem. Wat overblijft is wat elke markt heeft: een cyclus van ongeveer vier jaar, zoals de S&P 500 sinds 1945 met gemiddeld 49 maanden. In #325 gebruikt Bert de cyclus om te bepalen wanneer hij meer of minder bitcoin aanhoudt.
+**In de podcast.** In #436 verklaren ze de 'metronomisch precieze' variant dood: de voorspelde bodemdatum ging voorbij zonder bodem. Wat overblijft is wat elke markt heeft: een cyclus van ongeveer vier jaar, zoals de S&P 500 sinds 1945 met gemiddeld 49 maanden. In #325 gebruikt Bert de cyclus om te bepalen wanneer hij meer of minder bitcoin aanhoudt. In #445 merkt Bert op dat de val naar 40.800 dollar laat komt in het ritme van gemiddeld 47 maanden tussen bodems.
 
 **Denkvraag.** Wat gebeurt er met een patroon als iedereen erop gaat handelen?
 
@@ -507,13 +535,13 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### Capitulatie
 
 - Denker of bron: Marktpsychologie
-- Afleveringen: #403, #419 (01:31:52), #421, #444 (00:07:00)
+- Afleveringen: #403, #419 (01:31:52), #421, #444 (00:07:00), #445 (02:00:12)
 
 **Kern.** De fase waarin beleggers massaal en gedwongen verkopen: hoge gerealiseerde verliezen, veel handel en een daling die steeds sneller gaat. Vaak, maar niet altijd, dicht bij een bodem.
 
 **Beeld.** Een zaal die leegstroomt omdat iedereen tegelijk naar de nooduitgang rent.
 
-**In de podcast.** In #421 geven ze de kenmerken. In #419 zakt bitcoin naar $59.000 in een echte capitulatie, met kleinere verliezen dan eerder: logisch, want diep in een bearmarkt staan minder mensen nog op verlies. In #444 beschrijven ze capitulatie als onvrijwillig verkopen omdat je systeem je ertoe dwingt.
+**In de podcast.** In #421 geven ze de kenmerken. In #419 zakt bitcoin naar $59.000 in een echte capitulatie, met kleinere verliezen dan eerder: logisch, want diep in een bearmarkt staan minder mensen nog op verlies. In #444 beschrijven ze capitulatie als onvrijwillig verkopen omdat je systeem je ertoe dwingt. In #445 onderscheidt Bert gewone capitulatie, uitstappen om later weer in te stappen, van mentale capitulatie: bekende bitcoiners die afhaken omdat ze mislukking plausibel zijn gaan vinden.
 
 **Denkvraag.** Wat dwingt mensen tot verkopen, en hoe voorkom je dat jij die persoon bent?
 
@@ -529,6 +557,35 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 **In de podcast.** In #408 bespreken ze het rapport. Het idee bestaat al jaren, ze schreven er zelf zo'n zeven jaar eerder over, maar nu komt het met echte data van een van de grootste vermogensbeheerders. Directe impact verwachten ze niet: instellingen bewegen langzaam.
 
 **Denkvraag.** Welke 'nul-keuzes' maak je zonder dat je ze als keuze ziet?
+
+### Bayesiaans bijstellen
+
+- Denker of bron: Kansrekening (naar Thomas Bayes)
+- Afleveringen: #445 (01:46:52)
+- Genoemd door: Bert
+
+**Kern.** Je schetst meerdere toekomsten met elk een kans, en past die kansen aan zodra er nieuwe informatie is. Van mening veranderen is dan geen falen, maar gewoon nieuwe data verwerken.
+
+**Beeld.** Een weerbericht dat de regenkans elke paar uur bijwerkt.
+
+**In de podcast.** In #445 weigert Bert de val naar 40.800 dollar nog onder hun basisscenario van een milde bearmarkt te schuiven, met een bodem rond 48.000 tot 50.000 dollar. De weekly close van 46.300 dollar past er met welwillende oogharen nog net bij, maar dat vinden ze intellectueel oneerlijk: wie Bayesiaans denkt, stelt de kansen bij.
+
+**Denkvraag.** Welk scenario heb jij nog niet bijgesteld, terwijl de feiten al veranderd zijn?
+
+### De grote rotatie (silent IPO)
+
+- Denker of bron: Jordi Visser
+- Afleveringen: #445 (01:52:58)
+- Genoemd door: Bert
+- Status: context nog niet nagelezen
+
+**Kern.** Het idee dat bitcoin rond de 100.000 dollar een soort beursgang doormaakte: vroege houders verkochten op grote schaal aan nieuwe kopers. Daardoor steeg de koers veel minder dan de instroom van kapitaal deed verwachten.
+
+**Beeld.** Oprichters die bij een beursgang hun aandelen aan het publiek verkopen: veel geld erin, maar ook veel aanbod eruit.
+
+**In de podcast.** In #445 legt Bert uit waarom de top bleef steken op 126.000 dollar: er kwam een tijd lang zo'n 3 miljard dollar per dag aan vers kapitaal binnen, maar rond de 100.000 dollar kwam er heel veel aanbod vrij. Zij noemden dat de grote rotatie, Jordi Visser de Bitcoin silent IPO.
+
+**Denkvraag.** Wie verkoopt er eigenlijk aan jou als je koopt, en waarom op dat moment?
 
 ## Lijn: Veiligheid & bewaring
 
@@ -628,6 +685,20 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 
 **Denkvraag.** Wat zou jij willen zien voordat je een partij jouw geld toevertrouwt?
 
+### Blootgestelde public keys en adreshergebruik
+
+- Denker of bron: Bitcoin-adrestypes, van P2PK tot Taproot
+- Afleveringen: #445 (00:44:45)
+- Genoemd door: Bart
+
+**Kern.** Wie jouw public key kent, kan die bij een kraak van de krommecryptografie misschien omrekenen naar je private key. Pay-to-public-key en Taproot tonen die key altijd. Gehashte adressen verbergen hem, tot je vanaf zo'n adres verstuurt en er daarna opnieuw op ontvangt, of tot hij via een xpub, een server of een datalek uitlekt.
+
+**Beeld.** Een sleutelgat achter een klepje: zolang het klepje dicht blijft, kan niemand er een afdruk van maken.
+
+**In de podcast.** In #445 rekent Bert met BitView: zo'n 6,6 miljoen BTC ligt bloot, 1,88 miljoen omdat de key in het adres zit en 4,76 miljoen door een eerdere uitgave. Bart maakt het concreet: wekelijks DCA'en naar één adres zonder ooit te versturen is in deze zin geen hergebruik.
+
+**Denkvraag.** Weet jij op welk adrestype je bitcoin staat, en of je ooit vanaf dat adres hebt verstuurd?
+
 ## Lijn: Regels & geopolitiek
 
 ### MiCA
@@ -662,14 +733,14 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de begrippen, l
 ### CBDC en de digitale euro
 
 - Denker of bron: Centrale banken (ECB)
-- Afleveringen: #368, #388, #424
+- Afleveringen: #368, #388, #424, #445
 - Status: context nog niet nagelezen
 
 **Kern.** Digitaal geld dat de centrale bank zelf uitgeeft. Vragen gaan over privacy, programmeerbaarheid en de positie van gewone banken.
 
 **Beeld.** Contant geld, maar dan met een digitaal kasboek bij de centrale bank.
 
-**In de podcast.** In #424 bespreken ze een waarschijnlijke limiet van zo'n 3.000 tot 5.000 euro per persoon, zodat commerciële banken niet leeglopen. In #368: technisch kan een CBDC privacy bieden, de vraag is of het ontwerp dat doet. In #388 zetten ze een uitspraak van Lagarde in perspectief.
+**In de podcast.** In #424 bespreken ze een waarschijnlijke limiet van zo'n 3.000 tot 5.000 euro per persoon, zodat commerciële banken niet leeglopen. In #368: technisch kan een CBDC privacy bieden, de vraag is of het ontwerp dat doet. In #388 zetten ze een uitspraak van Lagarde in perspectief. In #445 staat een bookmark van Bert: de triloog heeft een akkoord bereikt over de digitale euro.
 
 **Denkvraag.** Wat zou jij willen weten over een digitale euro voordat je hem gebruikt?
 

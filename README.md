@@ -21,7 +21,7 @@ Zelfde werking als AI-denkspoor: stations lezen, Denkspoor Radio (voorlezen met 
 | Bestand | Inhoud |
 |---|---|
 | `index.html` | De pagina. Werkt los (GitHub Pages) en als Claude-artifact. |
-| `data/theories.json` | Alle 51 stations. |
+| `data/theories.json` | Alle 56 stations. |
 | `bronnen.html` | Kijk-, luister- en leeswerk uit de laatste drie afleveringen: nieuw naar oud, per aflevering video, audio, tekst. |
 | `data/bronnen.json` | De bronnen, met wie het aanraadde, tijdstip en waarom. |
 | `data/meta.json` | Laatst verwerkte aflevering en geciteerde afleveringen. |
@@ -29,6 +29,6 @@ Zelfde werking als AI-denkspoor: stations lezen, Denkspoor Radio (voorlezen met 
 
 ## Bron en status
 
-Opgebouwd per concept: elk begrip is opgezocht in alle uitgeschreven Satoshi Radio-afleveringen (t/m #444) via de Bitcoin Alpha-connector. Stations met `"geverifieerd": true` zijn gecontroleerd tegen de shownotes van de aflevering; bij `false` komt de context uit zoekfragmenten van het transcript en is die nog niet nagelezen.
+Opgebouwd per concept: elk begrip is opgezocht in alle uitgeschreven Satoshi Radio-afleveringen (t/m #445) via de Bitcoin Alpha-connector. Stations met `"geverifieerd": true` zijn gecontroleerd tegen de shownotes van de aflevering; bij `false` komt de context uit zoekfragmenten van het transcript en is die nog niet nagelezen.
 
 Persoonlijk leerproject, geen officiële uitgave van Bitcoin Alpha of Satoshi Radio, en geen beleggingsadvies.

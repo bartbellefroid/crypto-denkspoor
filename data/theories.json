@@ -78,6 +78,25 @@
   "toegevoegd": 356
  },
  {
+  "id": "bayesiaans",
+  "naam": "Bayesiaans bijstellen",
+  "denker": "Kansrekening (naar Thomas Bayes)",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 445,
+    "tijd": "01:46:52"
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Je schetst meerdere toekomsten met elk een kans, en past die kansen aan zodra er nieuwe informatie is. Van mening veranderen is dan geen falen, maar gewoon nieuwe data verwerken.",
+  "beeld": "Een weerbericht dat de regenkans elke paar uur bijwerkt.",
+  "toepassing": "In #445 weigert Bert de val naar 40.800 dollar nog onder hun basisscenario van een milde bearmarkt te schuiven, met een bodem rond 48.000 tot 50.000 dollar. De weekly close van 46.300 dollar past er met welwillende oogharen nog net bij, maar dat vinden ze intellectueel oneerlijk: wie Bayesiaans denkt, stelt de kansen bij.",
+  "vraag": "Welk scenario heb jij nog niet bijgesteld, terwijl de feiten al veranderd zijn?",
+  "geverifieerd": true,
+  "toegevoegd": 445
+ },
+ {
   "id": "bessent-put",
   "naam": "Fed put en Bessent put",
   "denker": "Marktjargon (sinds de 'Greenspan put')",
@@ -95,6 +114,25 @@
   "vraag": "Welk gedrag lok je uit als iedereen weet dat er altijd iemand ingrijpt?",
   "geverifieerd": true,
   "toegevoegd": 429
+ },
+ {
+  "id": "blootgestelde-pubkey",
+  "naam": "Blootgestelde public keys en adreshergebruik",
+  "denker": "Bitcoin-adrestypes, van P2PK tot Taproot",
+  "lijn": "custody",
+  "afleveringen": [
+   {
+    "nr": 445,
+    "tijd": "00:44:45"
+   }
+  ],
+  "spreker": "Bart",
+  "kern": "Wie jouw public key kent, kan die bij een kraak van de krommecryptografie misschien omrekenen naar je private key. Pay-to-public-key en Taproot tonen die key altijd. Gehashte adressen verbergen hem, tot je vanaf zo'n adres verstuurt en er daarna opnieuw op ontvangt, of tot hij via een xpub, een server of een datalek uitlekt.",
+  "beeld": "Een sleutelgat achter een klepje: zolang het klepje dicht blijft, kan niemand er een afdruk van maken.",
+  "toepassing": "In #445 rekent Bert met BitView: zo'n 6,6 miljoen BTC ligt bloot, 1,88 miljoen omdat de key in het adres zit en 4,76 miljoen door een eerdere uitgave. Bart maakt het concreet: wekelijks DCA'en naar \u00e9\u00e9n adres zonder ooit te versturen is in deze zin geen hergebruik.",
+  "vraag": "Weet jij op welk adrestype je bitcoin staat, en of je ooit vanaf dat adres hebt verstuurd?",
+  "geverifieerd": true,
+  "toegevoegd": 445
  },
  {
   "id": "box3",
@@ -168,12 +206,16 @@
    {
     "nr": 444,
     "tijd": "00:07:00"
+   },
+   {
+    "nr": 445,
+    "tijd": "02:00:12"
    }
   ],
   "spreker": "",
   "kern": "De fase waarin beleggers massaal en gedwongen verkopen: hoge gerealiseerde verliezen, veel handel en een daling die steeds sneller gaat. Vaak, maar niet altijd, dicht bij een bodem.",
   "beeld": "Een zaal die leegstroomt omdat iedereen tegelijk naar de nooduitgang rent.",
-  "toepassing": "In #421 geven ze de kenmerken. In #419 zakt bitcoin naar $59.000 in een echte capitulatie, met kleinere verliezen dan eerder: logisch, want diep in een bearmarkt staan minder mensen nog op verlies. In #444 beschrijven ze capitulatie als onvrijwillig verkopen omdat je systeem je ertoe dwingt.",
+  "toepassing": "In #421 geven ze de kenmerken. In #419 zakt bitcoin naar $59.000 in een echte capitulatie, met kleinere verliezen dan eerder: logisch, want diep in een bearmarkt staan minder mensen nog op verlies. In #444 beschrijven ze capitulatie als onvrijwillig verkopen omdat je systeem je ertoe dwingt. In #445 onderscheidt Bert gewone capitulatie, uitstappen om later weer in te stappen, van mentale capitulatie: bekende bitcoiners die afhaken omdat ze mislukking plausibel zijn gaan vinden.",
   "vraag": "Wat dwingt mensen tot verkopen, en hoe voorkom je dat jij die persoon bent?",
   "geverifieerd": true,
   "toegevoegd": 403
@@ -192,12 +234,15 @@
    },
    {
     "nr": 424
+   },
+   {
+    "nr": 445
    }
   ],
   "spreker": "",
   "kern": "Digitaal geld dat de centrale bank zelf uitgeeft. Vragen gaan over privacy, programmeerbaarheid en de positie van gewone banken.",
   "beeld": "Contant geld, maar dan met een digitaal kasboek bij de centrale bank.",
-  "toepassing": "In #424 bespreken ze een waarschijnlijke limiet van zo'n 3.000 tot 5.000 euro per persoon, zodat commerciële banken niet leeglopen. In #368: technisch kan een CBDC privacy bieden, de vraag is of het ontwerp dat doet. In #388 zetten ze een uitspraak van Lagarde in perspectief.",
+  "toepassing": "In #424 bespreken ze een waarschijnlijke limiet van zo'n 3.000 tot 5.000 euro per persoon, zodat commerci\u00eble banken niet leeglopen. In #368: technisch kan een CBDC privacy bieden, de vraag is of het ontwerp dat doet. In #388 zetten ze een uitspraak van Lagarde in perspectief. In #445 staat een bookmark van Bert: de triloog heeft een akkoord bereikt over de digitale euro.",
   "vraag": "Wat zou jij willen weten over een digitale euro voordat je hem gebruikt?",
   "geverifieerd": false,
   "toegevoegd": 368
@@ -223,7 +268,7 @@
   ],
   "spreker": "",
   "kern": "Bitcoin is pseudoniem, niet anoniem: elke stap is te volgen. CoinJoin bundelt transacties van meerdere gebruikers, zodat niet te zien is welke input bij welke output hoort.",
-  "beeld": "Twintig mensen gooien gelijke briefjes in een hoed en pakken er elk één uit.",
+  "beeld": "Twintig mensen gooien gelijke briefjes in een hoed en pakken er elk \u00e9\u00e9n uit.",
   "toepassing": "In #322 leggen ze uit dat geld van een exchange naar wallet naar wallet gewoon te volgen is. In #308 worden de ontwikkelaars van Samourai Wallet opgepakt, in #374 veroordeeld. In #311 moet een Tornado Cash-ontwikkelaar de gevangenis in.",
   "vraag": "Waar ligt voor jou de grens tussen privacy en verbergen?",
   "geverifieerd": false,
@@ -477,7 +522,7 @@
    }
   ],
   "spreker": "",
-  "kern": "Bij perpetual futures betalen longs en shorts elkaar een funding rate om de prijs dicht bij de spotprijs te houden. Veel hefboom aan één kant is brandstof: als de koers draait, worden posities gedwongen gesloten en versterkt dat de beweging.",
+  "kern": "Bij perpetual futures betalen longs en shorts elkaar een funding rate om de prijs dicht bij de spotprijs te houden. Veel hefboom aan \u00e9\u00e9n kant is brandstof: als de koers draait, worden posities gedwongen gesloten en versterkt dat de beweging.",
   "beeld": "Een rij dominostenen die zichzelf omduwt zodra de eerste valt.",
   "toepassing": "In #385 wordt de funding rate uitgelegd. In #429 gingen recordhoeveelheden shorts in vlammen op, gevolgd door echte vraag: zo'n $550 miljoen instroom in de ETF van BlackRock. In #401 bespreken ze de flash crash van 10 oktober, met naar schatting $28 miljard aan gedwongen afbouw.",
   "vraag": "Waarom is een stijging met echte kopers sterker dan een stijging door een short squeeze?",
@@ -518,7 +563,7 @@
   "kern": "Geen explosieve geldcreatie en geen echte krapte, maar geleidelijke, permanente verwatering. Net genoeg liquiditeit om schulden betaalbaar te houden, niet genoeg voor grote nieuwe bubbels.",
   "beeld": "Geen overstroming, maar een kraan die nooit helemaal dichtgaat.",
   "toepassing": "Peter bracht de thesis in #392. Ze zien het als mogelijk gunstig voor bitcoin: gestage groei in plaats van een blow-off top gevolgd door een crash.",
-  "vraag": "Hoe merk je langzame verwatering op, als er nooit één dramatisch moment is?",
+  "vraag": "Hoe merk je langzame verwatering op, als er nooit \u00e9\u00e9n dramatisch moment is?",
   "geverifieerd": true,
   "toegevoegd": 392
  },
@@ -586,7 +631,7 @@
    }
   ],
   "spreker": "",
-  "kern": "Aanvallers slaan versleutelde gegevens nu al op, om ze te ontsleutelen zodra dat technisch kan. Daarom moet de overstap naar nieuwe cryptografie ruim vóór die dag gebeuren.",
+  "kern": "Aanvallers slaan versleutelde gegevens nu al op, om ze te ontsleutelen zodra dat technisch kan. Daarom moet de overstap naar nieuwe cryptografie ruim v\u00f3\u00f3r die dag gebeuren.",
   "beeld": "Iemand neemt je kluis mee naar huis en wacht rustig op een betere boor.",
   "toepassing": "In #444 adviseert de NSA een onmiddellijke overstap naar post-quantum cryptografie en zegt ze tegelijk dat er geen acute dreiging is. Volgens de makers is dat niet tegenstrijdig: zo'n migratie kost jaren, en wat vandaag wordt onderschept kan later alsnog leesbaar zijn.",
   "vraag": "Welke gegevens van jou zijn over tien jaar nog gevoelig, en hoe zijn ze vandaag versleuteld?",
@@ -663,12 +708,15 @@
    {
     "nr": 439,
     "tijd": "00:55:50"
+   },
+   {
+    "nr": 445
    }
   ],
   "spreker": "",
   "kern": "Een tweede laag bovenop bitcoin. Je opent een betaalkanaal en betaalt daarbinnen snel en goedkoop. Alleen het openen en sluiten komt op de blockchain.",
   "beeld": "Een rekening openen in de kroeg en pas aan het eind van de avond afrekenen.",
-  "toepassing": "In #330 wordt BOLT12 opgenomen in de specificaties, een mijlpaal. In #356 heet Lightning 'fantastisch, maar met problemen'. In #439 blijkt uit eigen ervaring dat KYC-eisen en haperende wallets betalen in Nederland lastiger maken.",
+  "toepassing": "In #330 wordt BOLT12 opgenomen in de specificaties, een mijlpaal. In #356 heet Lightning 'fantastisch, maar met problemen'. In #439 blijkt uit eigen ervaring dat KYC-eisen en haperende wallets betalen in Nederland lastiger maken. In #445 staat een bookmark van Bart: John Carvalho over 'Sunsetting Self-Custodial Lightning'.",
   "vraag": "Wat is belangrijker voor betalen: de techniek, of dat de winkel het accepteert?",
   "geverifieerd": false,
   "toegevoegd": 330
@@ -688,12 +736,16 @@
    },
    {
     "nr": 430
+   },
+   {
+    "nr": 445,
+    "tijd": "00:54:39"
    }
   ],
   "spreker": "Bert",
-  "kern": "Voor dingen die niet verslijten, zoals ideeën, technologieën en instituties, geldt: hoe langer ze al bestaan, hoe langer ze naar verwachting nog bestaan.",
+  "kern": "Voor dingen die niet verslijten, zoals idee\u00ebn, technologie\u00ebn en instituties, geldt: hoe langer ze al bestaan, hoe langer ze naar verwachting nog bestaan.",
   "beeld": "Een boek dat al honderd jaar gelezen wordt, wordt waarschijnlijk over honderd jaar nog gelezen.",
-  "toepassing": "Bert noemt het in #400, toen goud een recordhoogte bereikte. In #417 gaat het om ontwikkelingen die geen hype van de dag zijn, maar waar grote spelers al jaren aan werken. In #430 valt het in een gesprek over de analyses van Jordi Visser.",
+  "toepassing": "Bert noemt het in #400, toen goud een recordhoogte bereikte. In #417 gaat het om ontwikkelingen die geen hype van de dag zijn, maar waar grote spelers al jaren aan werken. In #430 valt het in een gesprek over de analyses van Jordi Visser. In #445 gebruikt Bart het voor elliptische-krommecryptografie: lang bestaan zonder gekraakt te worden is ook iets waard, tegenover SHRINCS dat pas tien maanden bij Blockstream draait.",
   "vraag": "Hoe oud is bitcoin nu, en hoeveel vertrouwen zou het Lindy-effect daar dan aan geven?",
   "geverifieerd": false,
   "toegevoegd": 400
@@ -721,12 +773,16 @@
    {
     "nr": 366,
     "tijd": "00:40:43"
+   },
+   {
+    "nr": 445,
+    "tijd": "01:15:33"
    }
   ],
   "spreker": "",
   "kern": "De mempool is de wachtkamer van onbevestigde transacties. Wie meer fee biedt, komt eerder in een blok. Op lange termijn moeten fees de miners betalen, omdat de blokbeloning steeds verder daalt.",
   "beeld": "Een veiling om een plek in de bus die elke tien minuten vertrekt.",
-  "toepassing": "In #349 is de mempool opvallend leeg. In #361 vinden ze een lege mempool op lange termijn een risico voor het verdienmodel van miners en daarmee de veiligheid. In #366 heet dat het 'use it or lose it'-dilemma: een waardeopslag die niemand gebruikt, betaalt zijn bewakers niet.",
+  "toepassing": "In #349 is de mempool opvallend leeg. In #361 vinden ze een lege mempool op lange termijn een risico voor het verdienmodel van miners en daarmee de veiligheid. In #366 heet dat het 'use it or lose it'-dilemma: een waardeopslag die niemand gebruikt, betaalt zijn bewakers niet. In #445 lopen de fees op naar minimaal zo'n 7 sat/vbyte, en vrezen ze bij een migratie de bioscoop met \u00e9\u00e9n uitgang: 4 megabyte per tien minuten.",
   "vraag": "Wie betaalt straks de beveiliging van bitcoin als niemand er transacties mee doet?",
   "geverifieerd": true,
   "toegevoegd": 307
@@ -746,7 +802,7 @@
   ],
   "spreker": "",
   "kern": "Maximal Extractable Value: de extra winst die wie de volgorde van transacties in een blok bepaalt, kan halen. Denk aan voordringen voor een grote order. Het speelt vooral op Ethereum, maar kan ook bij bitcoin mining centraliseren.",
-  "beeld": "Een kassamedewerker die ziet wat jij gaat kopen en het net vóór jou opkoopt.",
+  "beeld": "Een kassamedewerker die ziet wat jij gaat kopen en het net v\u00f3\u00f3r jou opkoopt.",
   "toepassing": "In #305 merken ze op dat de 'MEV-oorlogen' van Ethereum zich mogelijk herhalen op bitcoin. In #307 komt het onderscheid langs tussen goede en slechte MEV, waarbij slechte MEV mining pools groter en machtiger maakt.",
   "vraag": "Wie zou in een eerlijk systeem de volgorde van transacties mogen bepalen?",
   "geverifieerd": false,
@@ -773,10 +829,10 @@
    }
   ],
   "spreker": "",
-  "kern": "De Europese regels voor cryptodienstverleners en stablecoins. Met één vergunning mag een partij in de hele EU werken, onder toezicht van een nationale toezichthouder.",
-  "beeld": "Een Europees rijbewijs: één keer examen, overal rijden.",
+  "kern": "De Europese regels voor cryptodienstverleners en stablecoins. Met \u00e9\u00e9n vergunning mag een partij in de hele EU werken, onder toezicht van een nationale toezichthouder.",
+  "beeld": "Een Europees rijbewijs: \u00e9\u00e9n keer examen, overal rijden.",
   "toepassing": "In #369 krijgen Coinbase en Kraken een vergunning, in #370 Bitvavo en Amdax, waarbij de AFM stevig doorvraagt. In #436 noemen ze MiCA en DAC8 als reden dat crypto juist makkelijk te belasten is.",
-  "vraag": "Maakt één Europese regel crypto veiliger, of vooral minder divers?",
+  "vraag": "Maakt \u00e9\u00e9n Europese regel crypto veiliger, of vooral minder divers?",
   "geverifieerd": false,
   "toegevoegd": 318
  },
@@ -813,7 +869,7 @@
   "spreker": "",
   "kern": "mNAV is de beurswaarde van een bitcoin-treasurybedrijf gedeeld door de waarde van zijn bitcoin. Boven 1 betaal je een premie en kan het bedrijf aandelen uitgeven om bitcoin bij te kopen. Onder 1 werkt die machine niet meer. 'BTC yield' is de eigen KPI voor groei in bitcoin per aandeel.",
   "beeld": "Een beleggingsfonds dat boven of onder zijn intrinsieke waarde noteert.",
-  "toepassing": "In #378 geeft Saylor guidance over bij welke mNAV hij nog aandelen uitgeeft. In #392 is de premie verdampt van boven 3 naar onder 1 en legt Strategy een dollarreserve aan. In #419 vinden ze kritiek op een negatieve BTC yield in één week te smal, omdat tegelijk de reserve werd aangevuld.",
+  "toepassing": "In #378 geeft Saylor guidance over bij welke mNAV hij nog aandelen uitgeeft. In #392 is de premie verdampt van boven 3 naar onder 1 en legt Strategy een dollarreserve aan. In #419 vinden ze kritiek op een negatieve BTC yield in \u00e9\u00e9n week te smal, omdat tegelijk de reserve werd aangevuld.",
   "vraag": "Waarom zou je een premie betalen op bitcoin via een aandeel, als je ook de bitcoin zelf kunt kopen?",
   "geverifieerd": true,
   "toegevoegd": 361
@@ -837,7 +893,7 @@
    }
   ],
   "spreker": "",
-  "kern": "Bij multisig zijn meerdere sleutels nodig om te tekenen, bijvoorbeeld 2 van 3. Bij Shamir Secret Sharing wordt één seed in delen gesplitst, waarvan een minimum nodig is om te herstellen. Multisig verdeelt het tekenen, Shamir verdeelt de back-up.",
+  "kern": "Bij multisig zijn meerdere sleutels nodig om te tekenen, bijvoorbeeld 2 van 3. Bij Shamir Secret Sharing wordt \u00e9\u00e9n seed in delen gesplitst, waarvan een minimum nodig is om te herstellen. Multisig verdeelt het tekenen, Shamir verdeelt de back-up.",
   "beeld": "Een kluis die alleen opengaat met twee van de drie sleutelhouders, tegenover een schatkaart in stukken.",
   "toepassing": "In #325 kiest Trezor voor Shamir in plaats van multisig. In #427 bleek bij de Coldcard-hack dat wie multisig of een passphrase had, zijn bitcoin hield.",
   "vraag": "Wat is gevaarlijker voor jou: dat iemand je sleutel steelt, of dat je hem zelf kwijtraakt?",
@@ -868,7 +924,7 @@
   "spreker": "",
   "kern": "Market value gedeeld door realized value: in hoeverre staat de gemiddelde houder op papier in de winst. In bullmarkttoppen loopt hij op naar 3,5 tot 5, bij bodems zakt hij richting 1.",
   "beeld": "Een thermometer voor ongerealiseerde winst in de hele markt.",
-  "toepassing": "In #337 stond hij op 2,6, met de opmerking dat hij in bullmarkten oploopt tot 3,5 à 5. In #392 zat er evenveel ongerealiseerde winst in de markt als in 2022-2023 bij $30.000: de markt was afgekoeld.",
+  "toepassing": "In #337 stond hij op 2,6, met de opmerking dat hij in bullmarkten oploopt tot 3,5 \u00e0 5. In #392 zat er evenveel ongerealiseerde winst in de markt als in 2022-2023 bij $30.000: de markt was afgekoeld.",
   "vraag": "Waarom zou veel papieren winst een markt kwetsbaar maken?",
   "geverifieerd": true,
   "toegevoegd": 305
@@ -888,12 +944,16 @@
    {
     "nr": 426,
     "tijd": "00:49:30"
+   },
+   {
+    "nr": 445,
+    "tijd": "00:20:12"
    }
   ],
   "spreker": "",
   "kern": "In 2017 spraken grote bedrijven en miners in New York af om SegWit in te voeren en daarna de blokgrootte te verdubbelen. De gebruikers wezen dat tweede deel af. Het werd het bewijs dat bedrijven bitcoin niet kunnen sturen.",
   "beeld": "Een directie die een besluit neemt, terwijl het personeel weigert de nieuwe regels te volgen.",
-  "toepassing": "In #426 lanceren BlackRock, Coinbase, Strategy, Galaxy en anderen het Bitcoin Security Consortium om developers te sponsoren, eerst voor quantumbestendigheid. Voor veel bitcoiners ruikt dat naar 2017: wie betaalt, bepaalt. De makers vinden juist dat bitcoin nog moet veranderen om te winnen, en houden het in de gaten.",
+  "toepassing": "In #426 lanceren BlackRock, Coinbase, Strategy, Galaxy en anderen het Bitcoin Security Consortium om developers te sponsoren, eerst voor quantumbestendigheid. Voor veel bitcoiners ruikt dat naar 2017: wie betaalt, bepaalt. De makers vinden juist dat bitcoin nog moet veranderen om te winnen, en houden het in de gaten. In #445 laat het consortium zich weer horen: volgens Bitcoin Magazine steunt het het voorstel van negen developers voor een post-quantum adrestype.",
   "vraag": "Wanneer is geld van grote partijen voor open source een hulp, en wanneer een vorm van sturing?",
   "geverifieerd": true,
   "toegevoegd": 324
@@ -981,6 +1041,25 @@
   "toegevoegd": 361
  },
  {
+  "id": "p2mr",
+  "naam": "P2MR en de kill switch",
+  "denker": "Voorstel van negen Bitcoin-developers (december 2026)",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 445,
+    "tijd": "00:49:44"
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Een voorgesteld nieuw adrestype, Pay-to-Merkle-Root. Achter het adres zit een boom met twee paden: een met elliptische-krommecryptografie en een post-quantum pad met SHRINCS, een handtekening op basis van hashes. Blijkt de krommecryptografie ooit gebroken, dan zet een kill switch dat pad voor alle adressen uit en blijft alleen het veilige pad over.",
+  "beeld": "Een huis met een gewone voordeur en een zware nooddeur: je gebruikt de voordeur, tot de dag dat die wordt dichtgemetseld.",
+  "toepassing": "In #445 legt Bert het voorstel uit zoals het op 7 en 8 december op tafel lag. SHRINCS-handtekeningen zijn 10 tot 100 keer zo groot, dus het voorstel stelt dat gebruik uit tot het echt nodig is. Om iedereen mee te krijgen mag je sloten stapelen: SHRINCS, de langere kromme P521 en desgewenst Satoshi's secp256k1. Eind januari moet er een concrete BIP liggen.",
+  "vraag": "Wat mag een noodplan kosten dat je pas gebruikt als het misgaat, en wie betaalt als het nooit nodig blijkt?",
+  "geverifieerd": true,
+  "toegevoegd": 445
+ },
+ {
   "id": "prediction-markets",
   "naam": "Prediction markets",
   "denker": "Polymarket, Kalshi",
@@ -1059,12 +1138,16 @@
    {
     "nr": 444,
     "tijd": "01:15:00"
+   },
+   {
+    "nr": 445,
+    "tijd": "00:40:40"
    }
   ],
   "spreker": "",
   "kern": "Bitcoin gebruikt SHA-256 voor mining en elliptische-krommecryptografie (ECDSA) voor handtekeningen. Een krachtige quantumcomputer, of nieuwe wiskunde, zou uit een publieke sleutel de private key kunnen afleiden. Q-day is de dag dat dat lukt.",
   "beeld": "Een slot waarvan de vorm van de sleutel aan de buitenkant te zien is.",
-  "toepassing": "In #444 is hun oordeel: met wat publiek bekend is, is bitcoin niet kapot. Een eventueel risico zit in de handtekeningen, niet in SHA-256, en het echte gevaar is dat de sociale consensus te traag op gang komt. In #436 adviseren ze geen haast: alleen migreren als je publieke sleutel al op de keten staat. In #390 schatte Adam Back het risico nog 20 tot 24 jaar weg.",
+  "toepassing": "In #444 is hun oordeel: met wat publiek bekend is, is bitcoin niet kapot. Een eventueel risico zit in de handtekeningen, niet in SHA-256, en het echte gevaar is dat de sociale consensus te traag op gang komt. In #436 adviseren ze geen haast: alleen migreren als je publieke sleutel al op de keten staat. In #390 schatte Adam Back het risico nog 20 tot 24 jaar weg. In #445 ligt er een concreet migratievoorstel: een nieuw adrestype met een post-quantum pad en een kill switch.",
   "vraag": "Hoe neem je als gemeenschap een besluit over munten waarvan de eigenaar misschien al lang weg is?",
   "geverifieerd": true,
   "toegevoegd": 390
@@ -1098,6 +1181,25 @@
   "toegevoegd": 300
  },
  {
+  "id": "satoshi-munten",
+  "naam": "De munten van Satoshi: bevriezen of laten liggen",
+  "denker": "Debat in de bitcoingemeenschap",
+  "lijn": "protocol",
+  "afleveringen": [
+   {
+    "nr": 445,
+    "tijd": "01:22:07"
+   }
+  ],
+  "spreker": "Bart",
+  "kern": "Wie niet kan migreren, zoals Satoshi, blijft achter op kwetsbare adressen. Het ene kamp zegt: eigendom is heilig, wie aan andermans munten komt, bouwt het bankensysteem na. Het andere kamp vreest dat gestolen munten bitcoin als institutionele belegging onderuit halen.",
+  "beeld": "Een onbeheerde erfenis in een kluis waarvan het slot elk jaar zwakker wordt.",
+  "toepassing": "In #445 zegt Bart dat hij beide kanten kan verdedigen. Bert noemt tussenvormen: een migratieperiode van een aantal jaar waarna niet verplaatste munten bevriezen, of hooguit zo'n 50 BTC per blok uit oude adrestypes. Bart nuanceert het beeld van \u00e9\u00e9n piratenschatkist: de munten staan in brokken van 50 op veel adressen, en het wereldwijde KYC/AML-apparaat maakt verzilveren lastig.",
+  "vraag": "Waar ligt voor jou de grens tussen het netwerk beschermen en aan andermans eigendom zitten?",
+  "geverifieerd": true,
+  "toegevoegd": 445
+ },
+ {
   "id": "selfish-mining",
   "naam": "Selfish mining en de 51%-aanval",
   "denker": "Eyal en Sirer (2013)",
@@ -1125,6 +1227,25 @@
   "vraag": "Hoeveel concentratie van rekenkracht vind jij nog acceptabel voor een 'gedecentraliseerd' netwerk?",
   "geverifieerd": true,
   "toegevoegd": 318
+ },
+ {
+  "id": "silent-ipo",
+  "naam": "De grote rotatie (silent IPO)",
+  "denker": "Jordi Visser",
+  "lijn": "markt",
+  "afleveringen": [
+   {
+    "nr": 445,
+    "tijd": "01:52:58"
+   }
+  ],
+  "spreker": "Bert",
+  "kern": "Het idee dat bitcoin rond de 100.000 dollar een soort beursgang doormaakte: vroege houders verkochten op grote schaal aan nieuwe kopers. Daardoor steeg de koers veel minder dan de instroom van kapitaal deed verwachten.",
+  "beeld": "Oprichters die bij een beursgang hun aandelen aan het publiek verkopen: veel geld erin, maar ook veel aanbod eruit.",
+  "toepassing": "In #445 legt Bert uit waarom de top bleef steken op 126.000 dollar: er kwam een tijd lang zo'n 3 miljard dollar per dag aan vers kapitaal binnen, maar rond de 100.000 dollar kwam er heel veel aanbod vrij. Zij noemden dat de grote rotatie, Jordi Visser de Bitcoin silent IPO.",
+  "vraag": "Wie verkoopt er eigenlijk aan jou als je koopt, en waarom op dat moment?",
+  "geverifieerd": false,
+  "toegevoegd": 445
  },
  {
   "id": "soft-hard-fork",
@@ -1286,7 +1407,7 @@
   ],
   "spreker": "Peter",
   "kern": "Je ziet alleen de winnaars die overbleven, niet de velen die afvielen. Daardoor overschat je de kans op succes en lijkt geluk op vakmanschap.",
-  "beeld": "Wald keek naar teruggekeerde bommenwerpers en adviseerde de plekken zónder kogelgaten te versterken: daar werden de vliegtuigen geraakt die niet terugkwamen.",
+  "beeld": "Wald keek naar teruggekeerde bommenwerpers en adviseerde de plekken z\u00f3nder kogelgaten te versterken: daar werden de vliegtuigen geraakt die niet terugkwamen.",
   "toepassing": "In #388 noemt een van de makers een eigen Alpha-artikel erover. In #401 valt het beeld van Russische roulette: wie na drie keer overhalen zichzelf geniaal noemt. In #431 bevestigt Peter het in een gesprek over succesverhalen.",
   "vraag": "Welk succesverhaal in jouw omgeving vertel je zonder de mensen die het niet haalden?",
   "geverifieerd": false,
@@ -1313,7 +1434,7 @@
   "kern": "Het risico dat de partij die jouw geld of bezit beheert niet kan of wil leveren: door faillissement, fraude of beslag. Bitcoin in eigen beheer heeft geen tegenpartij, maar legt het risico bij jezelf.",
   "beeld": "Je fiets in een bewaakte stalling: veilig, tot de stalling failliet gaat.",
   "toepassing": "In #305 noemen ze geen tegenpartijrisico als een van vier eigenschappen die aandelen, obligaties en bankgeld niet hebben. In #319 legt Bert uit hoe snel dat risico kan uitkomen. In #427: je haalt het weg en neemt in ruil een zware verantwoordelijkheid op je.",
-  "vraag": "Bij wie ligt in jouw financiële leven het tegenpartijrisico, en weet je dat?",
+  "vraag": "Bij wie ligt in jouw financi\u00eble leven het tegenpartijrisico, en weet je dat?",
   "geverifieerd": false,
   "toegevoegd": 305
  },
@@ -1338,12 +1459,16 @@
    },
    {
     "nr": 442
+   },
+   {
+    "nr": 445,
+    "tijd": "01:47:29"
    }
   ],
   "spreker": "",
   "kern": "Het idee dat bitcoin een vast ritme heeft: een piek ongeveer anderhalf jaar na de halving, dan een diepe bearmarkt, dan opnieuw. Strenge varianten noemen zelfs exacte dagen.",
   "beeld": "De seizoenen: je weet dat de winter komt, maar niet op welke dag de eerste vorst valt.",
-  "toepassing": "In #436 verklaren ze de 'metronomisch precieze' variant dood: de voorspelde bodemdatum ging voorbij zonder bodem. Wat overblijft is wat elke markt heeft: een cyclus van ongeveer vier jaar, zoals de S&P 500 sinds 1945 met gemiddeld 49 maanden. In #325 gebruikt Bert de cyclus om te bepalen wanneer hij meer of minder bitcoin aanhoudt.",
+  "toepassing": "In #436 verklaren ze de 'metronomisch precieze' variant dood: de voorspelde bodemdatum ging voorbij zonder bodem. Wat overblijft is wat elke markt heeft: een cyclus van ongeveer vier jaar, zoals de S&P 500 sinds 1945 met gemiddeld 49 maanden. In #325 gebruikt Bert de cyclus om te bepalen wanneer hij meer of minder bitcoin aanhoudt. In #445 merkt Bert op dat de val naar 40.800 dollar laat komt in het ritme van gemiddeld 47 maanden tussen bodems.",
   "vraag": "Wat gebeurt er met een patroon als iedereen erop gaat handelen?",
   "geverifieerd": true,
   "toegevoegd": 325

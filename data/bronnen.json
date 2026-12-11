@@ -1,6 +1,104 @@
 {
- "bijgewerkt": "2026-12-07",
+ "bijgewerkt": "2026-12-11",
  "afleveringen": [
+  {
+   "nr": 445,
+   "titel": "Hoe maakt Bitcoin de overstap naar post-quantum cryptografie?",
+   "datum": "2026-12-10",
+   "basis": "Shownotes en bookmarks van de aflevering, aangevuld met het transcript",
+   "items": [
+    {
+     "soort": "audio",
+     "titel": "Crypto Cast 459 over encryptie, bitcoin en post-quantum cryptografie",
+     "wie": "Bert",
+     "tijd": "00:33:18",
+     "waarom": "Bert noemt deze aflevering met Sjors Provoost als tip voor wie meer wil weten: een dik uur over het nieuwe adrestype en het algoritme erachter.",
+     "url": "",
+     "zoek": "g:Crypto Cast 459 postquantumcryptografie Sjors Provoost",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Recentste voorstel voor het nieuwe post-quantum adrestype (P2MR)",
+     "wie": "Bert",
+     "tijd": "00:49:44",
+     "waarom": "De bron achter de uitleg van deze week: een Merkle tree met een elliptic curve-pad, een SHRINCS-pad en een kill switch. Het voorstel verandert nog bijna dagelijks, dus lees de laatste versie.",
+     "url": "",
+     "zoek": "g:P2MR post-quantum bitcoin address proposal SHRINCS kill switch",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "6,6 miljoen BTC exposed (BitView)",
+     "wie": "Bert",
+     "tijd": "00:46:48",
+     "waarom": "Laat per adrestype zien hoeveel bitcoin een bekende public key heeft: 1,88 miljoen omdat de key in het adres zit en 4,76 miljoen door een eerdere uitgave.",
+     "url": "https://bitview.space/exposed",
+     "zoek": "",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Matt Corallo: dank aan iedereen die wil helpen",
+     "wie": "Bert",
+     "tijd": "00:48:36",
+     "waarom": "Voor Bert een teken van saamhorigheid: mensen die elkaar jaren met modder bekogelden, werken nu samen tegen een gemeenschappelijke vijand.",
+     "url": "",
+     "zoek": "x:Matt Corallo appreciate all the Bitcoiners reaching out to help proposal",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Satoshi over post-quantum cryptografie (Bitcointalk, 2010)",
+     "wie": "Bert",
+     "tijd": "01:09:00",
+     "waarom": "Satoshi schreef al dat je bij een geleidelijke verzwakking naar een sterkere handtekening kunt overstappen. Bert laat zien waarom dat in 2010 simpel klonk en nu een coördinatieprobleem is.",
+     "url": "",
+     "zoek": "g:Satoshi bitcointalk 2010 signatures compromised upgrade stronger",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Eric Wall: We're shrinking SHRINCS",
+     "wie": "",
+     "tijd": "",
+     "waarom": "Staat bij de bookmarks over het voorstel. In de aflevering niet apart besproken.",
+     "url": "",
+     "zoek": "x:Eric Wall shrinking SHRINCS",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Triloog bereikt akkoord over digitale euro",
+     "wie": "Bert",
+     "tijd": "",
+     "waarom": "Bookmark van Bert; in de aflevering niet besproken. Een vervolg op eerdere afleveringen over de digitale euro.",
+     "url": "",
+     "zoek": "g:triloog akkoord digitale euro",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "John Carvalho: Sunsetting Self-Custodial Lightning",
+     "wie": "Bart",
+     "tijd": "",
+     "waarom": "Bookmark van Bart; in de aflevering niet besproken.",
+     "url": "",
+     "zoek": "x:John Carvalho Sunsetting Self-Custodial Lightning",
+     "bron": "shownotes"
+    },
+    {
+     "soort": "tekst",
+     "titel": "Is bitcoin dead, for real this time?",
+     "wie": "Bart",
+     "tijd": "",
+     "waarom": "Bookmark van Bart; in de aflevering niet besproken. Past bij de vraag die de hosts in de marktupdate behandelen na de val naar 40.800 dollar.",
+     "url": "",
+     "zoek": "g:Is bitcoin dead, for real this time?",
+     "bron": "shownotes"
+    }
+   ]
+  },
   {
    "nr": 444,
    "titel": "NSA-alarm over encryptie, paniek door Cloudflare-CEO en Bitcoin zakt naar $52.000",
@@ -194,124 +292,6 @@
      "url": "",
      "zoek": "g:gehoord Jeroen Wollaars MCP",
      "bron": "transcript"
-    }
-   ]
-  },
-  {
-   "nr": 442,
-   "titel": "Komt het ooit nog goed met Bitcoin?",
-   "datum": "2026-11-19",
-   "basis": "Shownotes en bookmarks, aangevuld met het transcript",
-   "items": [
-    {
-     "soort": "video",
-     "titel": "Stanley Druckenmiller op de TomorrowX Summit",
-     "wie": "Peter",
-     "tijd": "00:48:28",
-     "waarom": "Een van de bekendste macrobeleggers zegt dat hij zich geen periode herinnert met minder zicht op de komende twaalf maanden. Bert ziet er het dilemma van Taleb in: je wilt beschermd zijn tegen een crash, maar wel meeprofiteren als het meezit.",
-     "url": "",
-     "zoek": "yt:Druckenmiller TomorrowX Summit not playing",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "audio",
-     "titel": "Crypto Cast over de debasement trade, met Paul Buitink",
-     "wie": "Bert",
-     "tijd": "01:22:45",
-     "waarom": "Een uur over de staat van het financiële systeem: deglobalisering, hoge staatsschulden en waarom inflatie hoger en grilliger blijft. De achtergrond van hun macroverhaal.",
-     "url": "",
-     "zoek": "g:Crypto Cast debasement trade Paul Buitink Bert Slagter",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "FD: Kraken wil bank worden",
-     "wie": "Bert",
-     "tijd": "00:25:25",
-     "waarom": "Past in de trend die zij zien: cryptobedrijven worden bank en banken gaan crypto aanbieden. Zij verwachten dat beide werelden rond 2030 grotendeels hetzelfde aanbieden.",
-     "url": "",
-     "zoek": "g:FD Kraken wil bank worden Arjun Sethi",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Payward neemt Tribe Capital over",
-     "wie": "Bert",
-     "tijd": "00:25:25",
-     "waarom": "Het concrete bewijs bij het FD-verhaal: Kraken voegt private markets toe om minder afhankelijk te zijn van handelsinkomsten, die tussen hype en stilte een factor tien kunnen schelen.",
-     "url": "",
-     "zoek": "g:Payward to Acquire Tribe Capital",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Wereldbank onderzoekt stablecoins met Citi en Circle",
-     "wie": "Bert",
-     "tijd": "01:09:46",
-     "waarom": "Volgens Bert een signaal dat instellingen van het abstracte 'crypto kan nuttig zijn' naar 'we gaan het gewoon proberen' bewegen. Het interessante zit in hoe het geld lokaal besteedbaar wordt.",
-     "url": "",
-     "zoek": "g:World Bank Citi Circle stablecoins development projects",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Curatorverslag Knaken: vorderingen €26 miljoen",
-     "wie": "Bart",
-     "tijd": "00:19:50",
-     "waarom": "Laat zien hoe groot het gat is: €26 miljoen aan vorderingen tegenover ongeveer €2,5 miljoen teruggehaald. Een les over tegenpartijrisico bij een Nederlandse partij.",
-     "url": "",
-     "zoek": "g:Knaken curator verslag vorderingen 26 miljoen",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Binance: \"100% 1:1 backing. Funds are SAFU!\"",
-     "wie": "Bart",
-     "tijd": "00:38:54",
-     "waarom": "Na de grote hack zegt Binance alle getroffen tegoeden te hebben gedekt, met een nieuwe proof of reserves. Bart wijst erop dat er nog haken en ogen aan zitten.",
-     "url": "",
-     "zoek": "x:Binance completed coverage proof of reserves snapshot SAFU",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Eric Wall over crypto en AI",
-     "wie": "Bart",
-     "tijd": "00:45:05",
-     "waarom": "Geen doemverhaal, maar een poging de tijdgeest te vangen: de extremen worden extremer, naar boven en naar beneden. Bart raadt aan het zelf door te lezen.",
-     "url": "",
-     "zoek": "x:Eric Wall crypto AI wake up and smell the roses",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Sombere tweets: \"The feeling that bitcoin is over is real\"",
-     "wie": "Peter",
-     "tijd": "00:41:28",
-     "waarom": "Een verzameling die het sentiment vastlegt. Peters les: als mensen geen verklaring vinden, concluderen ze dat het voorbij is. En 50 tot 75% van zulke posts is volgens hem engagement farming.",
-     "url": "",
-     "zoek": "x:the feeling that bitcoin is over is real",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "\"The last bull case for crypto just died\" en ChatGPT Wallet",
-     "wie": "Peter",
-     "tijd": "01:04:01",
-     "waarom": "Peter ontkracht deze post: ChatGPT Wallet gebruikt gewoon je eigen creditcard en lost microbetalingen voor AI-agents niet op. Het scenario waarin AI en crypto elkaar vinden, staat dus nog.",
-     "url": "",
-     "zoek": "x:the last bull case for crypto just died ChatGPT Wallet",
-     "bron": "shownotes"
-    },
-    {
-     "soort": "tekst",
-     "titel": "Taleb over de tandarts die naar koersen kijkt (en Kahneman)",
-     "wie": "Bert",
-     "tijd": "01:22:22",
-     "waarom": "Waarom vaak naar de koers kijken meer pijn doet dan plezier, ook bij een goede belegging. Bert schreef er ooit een Alpha-artikel over; Bart wijst op 'Thinking, Fast and Slow'.",
-     "url": "",
-     "zoek": "g:Taleb dentist checking portfolio Fooled by Randomness",
-     "bron": "shownotes"
     }
    ]
   }
